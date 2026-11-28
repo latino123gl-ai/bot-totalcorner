@@ -1719,17 +1719,17 @@ def main():
                         )
                         or
                         (
-                            "Coca" in home                 # 2° SQUADRA
+                            "Budapest" in home                 # 2° SQUADRA
                             and minute in [60]              # Minuto
-                            and (hg, ag) == (1,1)           # Risultato
+                            and (hg, ag) == (2,1)           # Risultato
                             and datt_h >= 0                 # Attacchi pericolosi
                             and (
-                                (on_h >= 6 and on_a >= 5)    # Tiri in porta
+                                (on_h >= 4 and on_a >= 4)    # Tiri in porta
                                 or
-                                (on_h >= 5 and on_a >= 6)
+                                (on_h >= 3 and on_a >= 5)
                             )
                             and (
-                                (off_h >= 9 and off_a >= 5)  # Tiri fuori 
+                                (off_h >= 2 and off_a >= 8)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -2001,19 +2001,19 @@ def main():
                         )
                         or
                         (
-                            "Termalica" in home                 # 2° SQUADRA
+                            "Budapest" in home                 # 2° SQUADRA
                             and minute in [60]              # Minuto
                             and (hg, ag) in [               # Risultato
-                                (0,0),(1,1)
+                                (0,0),(2,2)
                             ]              
                             and datt_h >= 0                 # Attacchi pericolosi
                             and (
-                                (on_h >= 6 and on_a >= 6)    # Tiri in porta
+                                (on_h >= 4 and on_a >= 5)    # Tiri in porta
                                 or
                                 (on_h >= 22 and on_a >= 22)
                             )
                             and (
-                                (off_h >= 4 and off_a >= 12)  # Tiri fuori 
+                                (off_h >= 2 and off_a >= 8)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )

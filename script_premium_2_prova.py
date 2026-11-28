@@ -1711,9 +1711,9 @@ def main():
                                 (on_h >= 4 and on_a >= 4)
                             )
                             and (
-                                (off_h >= 5 and off_a >= 4)  # Tiri fuori 
+                                (off_h >= 5 and off_a >= 5)  # Tiri fuori 
                                 or
-                                (off_h >= 4 and off_a >= 5)  # Tiri fuori 
+                                (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
                             and tot_shots_h >= 0             # Tiri totali casa
                         )

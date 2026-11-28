@@ -476,8 +476,8 @@ def main():
                     and (hg, ag) in [
                         (0,0)
                     ]    
-                    and datt_h <= 10
-                    and datt_a <= 10
+                    and datt_h <= 7
+                    and datt_a <= 7
                     and on_h == 0
                     and on_a == 0
                     and off_h >= 0                 # tiri fuori porta casa
@@ -1222,8 +1222,8 @@ def main():
                         )
                         or
                         (
-                            f"{hf_hg}-{hf_ag}" == "4-3"
-                            and (hg, ag) == (4,3)
+                            f"{hf_hg}-{hf_ag}" == "3-2"
+                            and (hg, ag) == (3,2)
                         )
                     )
                     and datt_h >= 40
@@ -1539,7 +1539,7 @@ def main():
                 # tiri in porta >= 0, tiri totali >= 0
                 if (
                     not state["r26"]                      # non ancora mandato
-                    and "Kifisias" in home                    
+                    and "Boreham" in home                    
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
                     and red_h == 0
@@ -1547,10 +1547,10 @@ def main():
                     and -3.5 <= handi_val <= -0.0
                     and minute in [59]
                     and (hg, ag) in [
-                        (0,0)
+                        (0,1)
                     ]    
-                    and datt_h >= 37
-                    and on_h >= 5
+                    and datt_h >= 54
+                    and on_h >= 3
                     and off_h >= 0
                     and tot_shots_h >= 0
                 ):
@@ -1579,7 +1579,7 @@ def main():
                 # tiri in porta >= 0, tiri totali >= 0
                 if (
                     not state["r27"]                      # non ancora mandato
-                    and "Kifisias" in home                    
+                    and "Stranraer" in home                    
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
                     and red_h == 0
@@ -1587,11 +1587,11 @@ def main():
                     and -4.0 <= handi_val <= -0.0
                     and minute in [59]
                     and (hg, ag) in [
-                        (0,0)
+                        (0,1)
                     ]    
-                    and datt_h >= 37
-                    and on_h >= 4
-                    and off_h >= 8
+                    and datt_h >= 50
+                    and on_h >= 5
+                    and off_h >= 0
                     and tot_shots_h >= 0
                 ):
                     msg = (
@@ -1619,7 +1619,7 @@ def main():
                 # tiri in porta >= 0, tiri totali >= 0
                 if (
                     not state["r28"]                      # non ancora mandato
-                    and "Ittifaq" in home                    
+                    and "Rangers" in home                    
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
                     and red_h == 0
@@ -1629,8 +1629,8 @@ def main():
                     and (hg, ag) in [
                         (0,1)
                     ]    
-                    and datt_h >= 0
-                    and on_h >= 6
+                    and datt_h >= 52
+                    and on_h >= 5
                     and off_h >= 0
                     and tot_shots_h >= 0
                 ):
@@ -1701,17 +1701,17 @@ def main():
                     not state["r30"]                      # non ancora mandato
                     and (
                         (
-                            "Ittifaq" in home                  # 1° SQUADRA
+                            "Cartagena" in home                  # 1° SQUADRA
                             and minute in [60]             # Minuto
-                            and (hg, ag) == (1,1)          # Risultato
+                            and (hg, ag) == (0,1)          # Risultato
                             and datt_h >= 0                # Attacchi pericolosi
                             and (
-                                (on_h >= 5 and on_a >= 6)   # Tiri in porta
+                                (on_h >= 5 and on_a >= 4)   # Tiri in porta
                                 or
-                                (on_h >= 4 and on_a >= 7)
+                                (on_h >= 4 and on_a >= 5)
                             )
                             and (
-                                (off_h >= 5 and off_a >= 7)  # Tiri fuori 
+                                (off_h >= 8 and off_a >= 7)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -1719,9 +1719,9 @@ def main():
                         )
                         or
                         (
-                            "Termalica" in home                 # 2° SQUADRA
+                            "Coca" in home                 # 2° SQUADRA
                             and minute in [60]              # Minuto
-                            and (hg, ag) == (1,0)           # Risultato
+                            and (hg, ag) == (1,1)           # Risultato
                             and datt_h >= 0                 # Attacchi pericolosi
                             and (
                                 (on_h >= 6 and on_a >= 5)    # Tiri in porta
@@ -1729,7 +1729,7 @@ def main():
                                 (on_h >= 5 and on_a >= 6)
                             )
                             and (
-                                (off_h >= 4 and off_a >= 12)  # Tiri fuori 
+                                (off_h >= 9 and off_a >= 5)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -1737,17 +1737,17 @@ def main():
                         )
                         or
                         (
-                            "Trethomas" in home                  # 3° SQUADRA
+                            "Aberdeen" in home                  # 3° SQUADRA
                             and minute in [60]                # Minuto
-                            and (hg, ag) == (0,1)             # Risultato
+                            and (hg, ag) == (1,0)             # Risultato
                             and datt_h >= 0                   # Attacchi pericolosi
                             and (
-                                (on_h >= 5 and on_a >= 3)      # Tiri in porta
+                                (on_h >= 6 and on_a >= 3)      # Tiri in porta
                                 or
-                                (on_h >= 4 and on_a >= 4)
+                                (on_h >= 5 and on_a >= 4)
                             ) 
                             and (
-                                (off_h >= 12 and off_a >= 8)  # Tiri fuori 
+                                (off_h >= 8 and off_a >= 4)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -1755,9 +1755,9 @@ def main():
                         )
                         or
                         (
-                            "Rapid" in home                    # 4° SQUADRA
+                            "Montpellier" in home                    # 4° SQUADRA
                             and minute in [60]                 # Minuto
-                            and (hg, ag) == (0,1)              # Risultato
+                            and (hg, ag) == (2,1)              # Risultato
                             and datt_h >= 0                    # Attacchi pericolosi
                             and (
                                 (on_h >= 5 and on_a >= 3)       # Tiri in porta
@@ -1765,7 +1765,7 @@ def main():
                                 (on_h >= 4 and on_a >= 4)
                             ) 
                             and (
-                                (off_h >= 5 and off_a >= 5)  # Tiri fuori 
+                                (off_h >= 3 and off_a >= 3)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -1773,35 +1773,35 @@ def main():
                         )
                         or
                         (
-                            "Voitsberg" in home                  # 5° SQUADRA
+                            "Redcar" in home                  # 5° SQUADRA
+                            and minute in [60]                  # Minuto
+                            and (hg, ag) == (1,0)               # Risultato
+                            and datt_h >= 0                     # Attacchi pericolosi
+                            and (                     
+                                (on_h >= 5 and on_a >= 6)        # Tiri in porta
+                                or
+                                (on_h >= 4 and on_a >= 7)
+                            ) 
+                            and (
+                                (off_h >= 5 and off_a >= 6)  # Tiri fuori 
+                                or
+                                (off_h >= 22 and off_a >= 22)  # Tiri fuori 
+                            )
+                            and tot_shots_h >= 0             # Tiri totali casa
+                        )
+                        or
+                        (
+                            "Colchester" in home                  # 6° SQUADRA
                             and minute in [60]                  # Minuto
                             and (hg, ag) == (2,1)               # Risultato
                             and datt_h >= 0                     # Attacchi pericolosi
                             and (                     
-                                (on_h >= 5 and on_a >= 3)        # Tiri in porta
+                                (on_h >= 5 and on_a >= 5)        # Tiri in porta
                                 or
-                                (on_h >= 4 and on_a >= 4)
-                            ) 
-                            and (
-                                (off_h >= 9 and off_a >= 7)  # Tiri fuori 
-                                or
-                                (off_h >= 22 and off_a >= 22)  # Tiri fuori 
-                            )
-                            and tot_shots_h >= 0             # Tiri totali casa
-                        )
-                        or
-                        (
-                            "Gornik" in home                  # 6° SQUADRA
-                            and minute in [60]                  # Minuto
-                            and (hg, ag) == (0,0)               # Risultato
-                            and datt_h >= 0                     # Attacchi pericolosi
-                            and (                     
-                                (on_h >= 6 and on_a >= 3)        # Tiri in porta
-                                or
-                                (on_h >= 5 and on_a >= 4)
+                                (on_h >= 4 and on_a >= 6)
                             )  
                             and (
-                                (off_h >= 6 and off_a >= 3)  # Tiri fuori 
+                                (off_h >= 3 and off_a >= 6)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -1841,9 +1841,9 @@ def main():
                     not state["r31"]                      # non ancora mandato
                     and (
                         (
-                            "Southampton" in home                  # 7° SQUADRA
+                            "Rochdale" in home                  # 7° SQUADRA
                             and minute in [60]             # Minuto
-                            and (hg, ag) == (0,0)          # Risultato
+                            and (hg, ag) == (1,1)          # Risultato
                             and datt_h >= 0                # Attacchi pericolosi
                             and (
                                 (on_h >= 5 and on_a >= 4)   # Tiri in porta
@@ -1851,7 +1851,7 @@ def main():
                                 (on_h >= 4 and on_a >= 5)
                             )
                             and (
-                                (off_h >= 7 and off_a >= 9)  # Tiri fuori 
+                                (off_h >= 3 and off_a >= 10)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -1859,17 +1859,17 @@ def main():
                         )
                         or
                         (
-                            "Batavia" in home                 # 8° SQUADRA
+                            "Cisterniga" in home                 # 8° SQUADRA
                             and minute in [60]              # Minuto
-                            and (hg, ag) == (0,0)           # Risultato
+                            and (hg, ag) == (0,1)           # Risultato
                             and datt_h >= 0                 # Attacchi pericolosi
                             and (
-                                (on_h >= 5 and on_a >= 3)    # Tiri in porta
+                                (on_h >= 5 and on_a >= 4)    # Tiri in porta
                                 or
-                                (on_h >= 4 and on_a >= 4)
+                                (on_h >= 4 and on_a >= 5)
                             )
                             and (
-                                (off_h >= 2 and off_a >= 4)  # Tiri fuori 
+                                (off_h >= 6 and off_a >= 4)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -1877,17 +1877,17 @@ def main():
                         )
                         or
                         (
-                            "Dag" in home                  # 9° SQUADRA
+                            "Leamington" in home                  # 9° SQUADRA
                             and minute in [60]                # Minuto
-                            and (hg, ag) == (1,1)             # Risultato
+                            and (hg, ag) == (1,2)             # Risultato
                             and datt_h >= 0                   # Attacchi pericolosi
                             and (
-                                (on_h >= 5 and on_a >= 5)      # Tiri in porta
+                                (on_h >= 5 and on_a >= 7)      # Tiri in porta
                                 or
-                                (on_h >= 4 and on_a >= 6)
+                                (on_h >= 4 and on_a >= 8)
                             ) 
                             and (
-                                (off_h >= 6 and off_a >= 3)  # Tiri fuori 
+                                (off_h >= 3 and off_a >= 5)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -1895,9 +1895,9 @@ def main():
                         )
                         or
                         (
-                            "APR" in home                    # 10° SQUADRA
+                            "Louletano" in home                    # 10° SQUADRA
                             and minute in [60]                 # Minuto
-                            and (hg, ag) == (0,0)              # Risultato
+                            and (hg, ag) == (2,1)              # Risultato
                             and datt_h >= 0                    # Attacchi pericolosi
                             and (
                                 (on_h >= 6 and on_a >= 3)       # Tiri in porta
@@ -1905,7 +1905,7 @@ def main():
                                 (on_h >= 5 and on_a >= 4)
                             ) 
                             and (
-                                (off_h >= 9 and off_a >= 3)  # Tiri fuori 
+                                (off_h >= 3 and off_a >= 5)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -1913,17 +1913,17 @@ def main():
                         )
                         or
                         (
-                            "City" in home                  # 11° SQUADRA
+                            "Swindon" in home                  # 11° SQUADRA
                             and minute in [60]                  # Minuto
-                            and (hg, ag) == (1,1)               # Risultato
-                            and datt_h >= 54                     # Attacchi pericolosi
+                            and (hg, ag) == (0,1)               # Risultato
+                            and datt_h >= 0                     # Attacchi pericolosi
                             and (                     
-                                (on_h >= 4 and on_a >= 5)        # Tiri in porta
+                                (on_h >= 4 and on_a >= 4)        # Tiri in porta
                                 or
-                                (on_h >= 4 and on_a >= 2)
+                                (on_h >= 3 and on_a >= 5)
                             ) 
                             and (
-                                (off_h >= 1 and off_a >= 9)  # Tiri fuori 
+                                (off_h >= 8 and off_a >= 4)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -1933,15 +1933,15 @@ def main():
                         (
                             "Taipei" in home                  # 12° SQUADRA
                             and minute in [60]                  # Minuto
-                            and (hg, ag) == (1,0)               # Risultato
+                            and (hg, ag) == (1,1)               # Risultato
                             and datt_h >= 0                     # Attacchi pericolosi
                             and (                     
-                                (on_h >= 3 and on_a >= 0)        # Tiri in porta
+                                (on_h >= 4 and on_a >= 6)        # Tiri in porta
                                 or
-                                (on_h >= 9 and on_a >= 1)
+                                (on_h >= 3 and on_a >= 7)
                             )  
                             and (
-                                (off_h >= 3 and off_a >= 5)  # Tiri fuori 
+                                (off_h >= 5 and off_a >= 3)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )

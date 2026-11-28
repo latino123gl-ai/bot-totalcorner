@@ -2003,8 +2003,8 @@ def main():
                         )
                         or
                         (
-                            "and ish == "1"" in home                 # 2° SQUADRA
-                            and minute in [60]              # Minuto
+                            "Ipswich" in home                 # 2° SQUADRA
+                            and minute in [55, 57, 60]              # Minuto
                             and (hg, ag) in [               # Risultato
                                 (0,0),(2,2)
                             ]              

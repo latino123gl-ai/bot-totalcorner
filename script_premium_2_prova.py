@@ -1701,20 +1701,20 @@ def main():
                     not state["r30"]                      # non ancora mandato
                     and (
                         (
-                            "Bnei" in home                  # 1° SQUADRA
+                            "Berlaar" in home                  # 1° SQUADRA
                             and ish == "1"
                             and 50 <= minute <= 60         # Minuto
-                            and (hg, ag) == (1,1)          # Risultato
+                            and (hg, ag) == (1,0)          # Risultato
                             and datt_h >= 0                # Attacchi pericolosi
                             and (
-                                (on_h >= 4 and on_a >= 5)   # Tiri in porta
+                                (on_h >= 6 and on_a >= 3)   # Tiri in porta
                                 or
-                                (on_h >= 3 and on_a >= 2)
+                                (on_h >= 5 and on_a >= 4)
                             )
                             and (
-                                (off_h >= 3 and off_a >= 7)  # Tiri fuori 
+                                (off_h >= 5 and off_a >= 3)  # Tiri fuori 
                                 or
-                                (off_h >= 22 and off_a >= 22)  # Tiri fuori 
+                                (off_h >= 4 and off_a >= 4)  # Tiri fuori 
                             )
                             and tot_shots_h >= 0             # Tiri totali casa
                         )
@@ -1760,7 +1760,7 @@ def main():
                         (
                             "Montpellier" in home                    # 4° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                 # Minuto
+                            and 50 <= minute <= 60                 # Minuto
                             and (hg, ag) == (2,1)              # Risultato
                             and datt_h >= 0                    # Attacchi pericolosi
                             and (
@@ -1779,7 +1779,7 @@ def main():
                         (
                             "Redcar" in home                  # 5° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                  # Minuto
+                            and 50 <= minute <= 60                  # Minuto
                             and (hg, ag) == (1,0)               # Risultato
                             and datt_h >= 0                     # Attacchi pericolosi
                             and (                     
@@ -1798,7 +1798,7 @@ def main():
                         (
                             "Colchester" in home                  # 6° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                  # Minuto
+                            and 50 <= minute <= 60                  # Minuto
                             and (hg, ag) == (2,1)               # Risultato
                             and datt_h >= 0                     # Attacchi pericolosi
                             and (                     
@@ -1849,7 +1849,7 @@ def main():
                         (
                             "Rochdale" in home                  # 7° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]             # Minuto
+                            and 50 <= minute <= 60             # Minuto
                             and (hg, ag) == (1,1)          # Risultato
                             and datt_h >= 0                # Attacchi pericolosi
                             and (
@@ -1868,7 +1868,7 @@ def main():
                         (
                             "Cisterniga" in home                 # 8° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]              # Minuto
+                            and 50 <= minute <= 60              # Minuto
                             and (hg, ag) == (0,1)           # Risultato
                             and datt_h >= 0                 # Attacchi pericolosi
                             and (
@@ -1887,7 +1887,7 @@ def main():
                         (
                             "Leamington" in home                  # 9° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                # Minuto
+                            and 50 <= minute <= 60                # Minuto
                             and (hg, ag) == (1,2)             # Risultato
                             and datt_h >= 0                   # Attacchi pericolosi
                             and (
@@ -1906,7 +1906,7 @@ def main():
                         (
                             "Louletano" in home                    # 10° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                 # Minuto
+                            and 50 <= minute <= 60                 # Minuto
                             and (hg, ag) == (2,1)              # Risultato
                             and datt_h >= 0                    # Attacchi pericolosi
                             and (
@@ -1925,7 +1925,7 @@ def main():
                         (
                             "Swindon" in home                  # 11° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                  # Minuto
+                            and 50 <= minute <= 60                  # Minuto
                             and (hg, ag) == (0,1)               # Risultato
                             and datt_h >= 0                     # Attacchi pericolosi
                             and (                     
@@ -1944,7 +1944,7 @@ def main():
                         (
                             "Taipei" in home                  # 12° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                  # Minuto
+                            and 50 <= minute <= 60                  # Minuto
                             and (hg, ag) == (1,1)               # Risultato
                             and datt_h >= 0                     # Attacchi pericolosi
                             and (                     
@@ -1995,7 +1995,7 @@ def main():
                         (
                             "Stuttgart" in home                  # 1° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]             # Minuto
+                            and 50 <= minute <= 60             # Minuto
                             and (hg, ag) in [              # Risultato
                                 (1,2),(2,1)
                             ]    
@@ -2016,7 +2016,7 @@ def main():
                         (
                             "Ipswich" in home                 # 2° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]              # Minuto
+                            and 50 <= minute <= 60              # Minuto
                             and (hg, ag) in [               # Risultato
                                 (0,0),(2,2)
                             ]              
@@ -2037,7 +2037,7 @@ def main():
                         (
                             "Trethomas" in home                  # 3° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                # Minuto
+                            and 50 <= minute <= 60                # Minuto
                             and (hg, ag) in [              # Risultato
                                 (1,1),(0,0)
                             ]    
@@ -2058,7 +2058,7 @@ def main():
                         (
                             "Rapid" in home                    # 4° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                 # Minuto
+                            and 50 <= minute <= 60                 # Minuto
                             and (hg, ag) in [              # Risultato
                                 (1,1),(1,0)
                             ]    
@@ -2079,7 +2079,7 @@ def main():
                         (
                             "Samsunspor" in home                  # 5° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]              # Minuto
+                            and 50 <= minute <= 60              # Minuto
                             and (hg, ag) in [               # Risultato
                                 (0,0),(1,1)
                             ]    
@@ -2100,7 +2100,7 @@ def main():
                         (
                             "Gornik" in home                  # 6° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                  # Minuto
+                            and 50 <= minute <= 60                  # Minuto
                             and (hg, ag) in [                   # Risultato
                                 (0,1),(1,0)
                             ]    
@@ -2153,7 +2153,7 @@ def main():
                         (
                             "Volos" in home                  # 7° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]             # Minuto
+                            and 50 <= minute <= 60             # Minuto
                             and (hg, ag) in [              # Risultato
                                 (0,1),(1,0)
                             ]    
@@ -2174,7 +2174,7 @@ def main():
                         (
                             "Werder" in home                 # 8° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]              # Minuto
+                            and 50 <= minute <= 60              # Minuto
                             and (hg, ag) in [               # Risultato
                                 (1,2),(2,1)
                             ]              
@@ -2195,7 +2195,7 @@ def main():
                         (
                             "Carmarthen" in home                  # 9° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                # Minuto
+                            and 50 <= minute <= 60                # Minuto
                             and (hg, ag) in [              # Risultato
                                 (2,2),(1,0)
                             ]    
@@ -2216,7 +2216,7 @@ def main():
                         (
                             "Bangor" in home                    # 10° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                 # Minuto
+                            and 50 <= minute <= 60                 # Minuto
                             and (hg, ag) in [              # Risultato
                                 (0,0),(2,2)
                             ]    
@@ -2237,7 +2237,7 @@ def main():
                         (
                             "Newport" in home                  # 11° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]              # Minuto
+                            and 50 <= minute <= 60              # Minuto
                             and (hg, ag) in [               # Risultato
                                 (2,1),(1,2)
                             ]    
@@ -2258,7 +2258,7 @@ def main():
                         (
                             "Denbigh" in home                  # 12° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                  # Minuto
+                            and 50 <= minute <= 60                  # Minuto
                             and (hg, ag) in [                   # Risultato
                                 (0,1),(1,0)
                             ]    

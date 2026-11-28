@@ -1703,7 +1703,7 @@ def main():
                         (
                             "Bnei" in home                  # 1° SQUADRA
                             and ish == "1"
-                            and 60 <= minute <= 70    # Minuto
+                            and 50 <= minute <= 60         # Minuto
                             and (hg, ag) == (1,1)          # Risultato
                             and datt_h >= 0                # Attacchi pericolosi
                             and (
@@ -1722,7 +1722,7 @@ def main():
                         (
                             "Ipswich" in home                 # 2° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]              # Minuto
+                            and 50 <= minute <= 60              # Minuto
                             and (hg, ag) == (1,2)           # Risultato
                             and datt_h >= 0                 # Attacchi pericolosi
                             and (
@@ -1739,18 +1739,18 @@ def main():
                         )
                         or
                         (
-                            "Aberdeen" in home                  # 3° SQUADRA
+                            "Fanatico" in home                  # 3° SQUADRA
                             and ish == "1"
-                            and minute in [55, 57, 60]                # Minuto
+                            and 50 <= minute <= 60                # Minuto
                             and (hg, ag) == (1,0)             # Risultato
                             and datt_h >= 0                   # Attacchi pericolosi
                             and (
-                                (on_h >= 6 and on_a >= 3)      # Tiri in porta
+                                (on_h >= 3 and on_a >= 2)      # Tiri in porta
                                 or
                                 (on_h >= 5 and on_a >= 4)
                             ) 
                             and (
-                                (off_h >= 8 and off_a >= 4)  # Tiri fuori 
+                                (off_h >= 4 and off_a >= 0)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )

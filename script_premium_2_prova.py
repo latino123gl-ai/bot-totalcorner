@@ -1539,7 +1539,7 @@ def main():
                 # tiri in porta >= 0, tiri totali >= 0
                 if (
                     not state["r26"]                      # non ancora mandato
-                    and "Copenhagen" in home                    
+                    and "Khonkaen" in home                    
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
                     and red_h == 0
@@ -1547,11 +1547,11 @@ def main():
                     and -3.5 <= handi_val <= -0.0
                     and minute in [59]
                     and (hg, ag) in [
-                        (3,0)
+                        (1,1)
                     ]    
-                    and datt_h >= 71
-                    and on_h >= 9
-                    and off_h >= 4
+                    and datt_h >= 0
+                    and on_h >= 7
+                    and off_h >= 0
                     and tot_shots_h >= 0
                 ):
                     msg = (
@@ -1579,7 +1579,7 @@ def main():
                 # tiri in porta >= 0, tiri totali >= 0
                 if (
                     not state["r27"]                      # non ancora mandato
-                    and "Gyor" in home                    
+                    and "Khonkaen" in home                    
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
                     and red_h == 0
@@ -1587,11 +1587,11 @@ def main():
                     and -4.0 <= handi_val <= -0.0
                     and minute in [59]
                     and (hg, ag) in [
-                        (0,0)
+                        (1,1)
                     ]    
-                    and datt_h >= 48
-                    and on_h >= 8
-                    and off_h >= 0
+                    and datt_h >= 50
+                    and on_h >= 6
+                    and off_h >= 2
                     and tot_shots_h >= 0
                 ):
                     msg = (
@@ -2283,7 +2283,7 @@ def main():
                 # tiri in porta >= 0, tiri totali >= 0
                 if (
                     not state["r34"]                      # non ancora mandato
-                    and "Gyor" in home                    
+                    and "Khonkaen" in home                    
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
                     and red_h == 0
@@ -2291,10 +2291,10 @@ def main():
                     and -4.0 <= handi_val <= -0.0
                     and minute in [53]
                     and (hg, ag) in [
-                        (0,0)
+                        (1,1)
                     ]    
-                    and datt_h >= 41
-                    and on_h >= 7
+                    and datt_h >= 45
+                    and on_h >= 6
                     and off_h >= 0
                     and tot_shots_h >= 0
                 ):

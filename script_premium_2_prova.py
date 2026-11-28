@@ -1701,17 +1701,18 @@ def main():
                     not state["r30"]                      # non ancora mandato
                     and (
                         (
-                            "Rosenborg" in home                  # 1° SQUADRA
-                            and minute in [60]             # Minuto
+                            "Stuttgart" in home                  # 1° SQUADRA
+                            and ish == "1"
+                            and minute in [55, 57, 60]    # Minuto
                             and (hg, ag) == (1,1)          # Risultato
                             and datt_h >= 0                # Attacchi pericolosi
                             and (
-                                (on_h >= 5 and on_a >= 3)   # Tiri in porta
+                                (on_h >= 4 and on_a >= 5)   # Tiri in porta
                                 or
-                                (on_h >= 4 and on_a >= 4)
+                                (on_h >= 3 and on_a >= 6)
                             )
                             and (
-                                (off_h >= 8 and off_a >= 2)  # Tiri fuori 
+                                (off_h >= 6 and off_a >= 10)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -1719,17 +1720,18 @@ def main():
                         )
                         or
                         (
-                            "Vaduz" in home                 # 2° SQUADRA
-                            and minute in [60]              # Minuto
-                            and (hg, ag) == (2,1)           # Risultato
+                            "Ipswich" in home                 # 2° SQUADRA
+                            and ish == "1"
+                            and minute in [55, 57, 60]              # Minuto
+                            and (hg, ag) == (1,2)           # Risultato
                             and datt_h >= 0                 # Attacchi pericolosi
                             and (
-                                (on_h >= 4 and on_a >= 5)    # Tiri in porta
+                                (on_h >= 4 and on_a >= 6)    # Tiri in porta
                                 or
-                                (on_h >= 3 and on_a >= 6)
+                                (on_h >= 3 and on_a >= 7)
                             )
                             and (
-                                (off_h >= 5 and off_a >= 7)  # Tiri fuori 
+                                (off_h >= 6 and off_a >= 9)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -1981,19 +1983,19 @@ def main():
                     not state["r32"]                      # non ancora mandato
                     and (
                         (
-                            "Rosenborg" in home                  # 1° SQUADRA
-                            and minute in [60]             # Minuto
+                            "Stuttgart" in home                  # 1° SQUADRA
+                            and minute in [55, 57, 60]             # Minuto
                             and (hg, ag) in [              # Risultato
                                 (1,2),(2,1)
                             ]    
                             and datt_h >= 0                # Attacchi pericolosi
                             and (
-                                (on_h >= 5 and on_a >= 4)   # Tiri in porta
+                                (on_h >= 4 and on_a >= 6)   # Tiri in porta
                                 or
                                 (on_h >= 22 and on_a >= 22)
                             )
                             and (
-                                (off_h >= 11 and off_a >= 5)  # Tiri fuori 
+                                (off_h >= 6 and off_a >= 10)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )
@@ -2001,19 +2003,19 @@ def main():
                         )
                         or
                         (
-                            "Vaduz" in home                 # 2° SQUADRA
+                            "and ish == "1"" in home                 # 2° SQUADRA
                             and minute in [60]              # Minuto
                             and (hg, ag) in [               # Risultato
                                 (0,0),(2,2)
                             ]              
                             and datt_h >= 0                 # Attacchi pericolosi
                             and (
-                                (on_h >= 4 and on_a >= 6)    # Tiri in porta
+                                (on_h >= 4 and on_a >= 7)    # Tiri in porta
                                 or
                                 (on_h >= 22 and on_a >= 22)
                             )
                             and (
-                                (off_h >= 5 and off_a >= 7)  # Tiri fuori 
+                                (off_h >= 6 and off_a >= 9)  # Tiri fuori 
                                 or
                                 (off_h >= 22 and off_a >= 22)  # Tiri fuori 
                             )

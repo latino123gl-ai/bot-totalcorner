@@ -447,7 +447,7 @@ def main():
                     and handi_val is not None
                     and red_h == 0
                     and red_a == 0
-                    and -1.5 <= handi_val <= +0.5
+                    and -1.0 <= handi_val <= +1.0
                     and ish == "1"
                     and 55 <= minute <= 60
                     and f"{hf_hg}-{hf_ag}" in (
@@ -568,7 +568,7 @@ def main():
                     and handi_val is not None
                     and red_h == 0
                     and red_a == 0
-                    and -1.5 <= handi_val <= +0.5
+                    and -1.0 <= handi_val <= +1.0
                     and ish == "1"
                     and 55 <= minute <= 60
                     and f"{hf_hg}-{hf_ag}" in (

@@ -507,14 +507,13 @@ def main():
                         state["r5_result_changed"] = True
                 if (
                     not state["r5"]                 # non ancora mandato
-                    and not state["r5_result_changed"]
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
                     and red_h == 0
                     and red_a == 0
                     and -1.5 <= handi_val <= +0.5
                     and ish == "1"
-                    and 77 <= minute <= 89
+                    and 49 <= minute <= 89
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "0-1",
@@ -525,10 +524,10 @@ def main():
                     )
                     and datt_h >= 0                 # attacchi pericolosi casa
                     and match_id in ht_shots_on
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 0
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 1
-                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 1
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0
+                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0
                     and off_h >= 0                   # tiri fuori casa
                     and tot_shots_h >= 0             # tiri totali casa
                     and isinstance(p_goal, list)
@@ -538,10 +537,10 @@ def main():
                     and len(p_asian) == 1
                     and -1.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +0.5
                 ):
-                    tiri_porta_casa_2t = on_h - ht_shots_on[match_id]["tiri_porta_casa"]
-                    tiri_porta_ospite_2t = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
-                    tiri_fuori_casa_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
-                    tiri_fuori_ospite_2t = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
+                    tiri_porta_2t = on_h - ht_shots_on[match_id]["tiri_porta_casa"]
+                    tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
+                    tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
+                    tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
                     msg = (
                         "⚽ PAREGGIO PRIMO TEMPO NUOVA\n\n"
                         f"Lega: {league}\n"
@@ -553,8 +552,8 @@ def main():
                         f"Gol line: {p_goal}\n"
                         f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
-                        f"Tiri in porta 2° tempo: {tiri_porta_casa_2t}-{tiri_porta_2t_ospite}\n"
-                        f"Tiri fuori 2° tempo: {tiri_fuori_ospite_2t}-{tiri_fuori_2t_ospite}\n"
+                        f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
+                        f"Tiri fuori 2° tempo: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"

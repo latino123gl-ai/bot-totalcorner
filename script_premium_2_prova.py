@@ -394,40 +394,53 @@ def main():
                     send_msg(msg)
                     state["r2"] = True
 
-                 # ================= ⚽️ 12 TIRI IN PORTA FAVORITA =================
-                # Solo MASCHILI, handi casa +3.5..+1.5, minuto 60,
-                # pericolosi casa >= 10, tiri totali >= 1
+                # ================= ⚽ PAREGGIO PRIMO TEMPO NUOVA 1 =================
+                # CONTROLLO RISULTATO SOLO REGOLA 5
+                if match_id in ht_shots_on and not state["r3_result_changed"]:
+                    if (
+                        hg != ht_shots_on[match_id]["risultato_pt_casa"]
+                        or ag != ht_shots_on[match_id]["risultato_pt_ospite"]
+                    ):
+                        state["r3_result_changed"] = True
                 if (
                     not state["r3"]                 # non ancora mandato
+                    and not state["r3_result_changed"]  # risultato non cambiato
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
-                    and -3.0 <= handi_val <= -0.5
                     and red_h == 0
                     and red_a == 0
-                    and minute in [53, 62]
+                    and -1.5 <= handi_val <= +0.5
                     and ish == "1"
-                    and (
-                        f"{hf_hg}-{hf_ag}" == "0-0" or
-                        f"{hf_hg}-{hf_ag}" == "9-9"
+                    and 52 <= minute <= 60
+                    and f"{hf_hg}-{hf_ag}" in (
+                        "0-0",
+                        "0-1",
+                        "1-0",
+                        "1-1",
+                        "1-2",
+                        "2-1"
                     )
-                    and (hg, ag) in [
-                        (0,0)
-                    ]    
-                    and datt_h >= 4              # attacchi pericolosi casa
-                    and (on_h + on_a) >= 12        # tiri in porta casa e ospite
-                    and on_h >= 5 
-                    and on_a >= 4                  # tiri in porta casa
-                    and off_h >= 0                 # tiri fuori porta casa
-                    and tot_shots_h >= 1
+                    and datt_h >= 0                 # attacchi pericolosi casa
+                    and match_id in ht_shots_on
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 3
+                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 2
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2
+                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 2
+                    and off_h >= 0                   # tiri fuori casa
+                    and tot_shots_h >= 0             # tiri totali casa
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1
-                    and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.5
+                    and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.0
                     and isinstance(p_asian, list)
                     and len(p_asian) == 1
-                    and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
+                    and -1.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +0.5
                 ):
+                    tiri_porta_2t = on_h - ht_shots_on[match_id]["tiri_porta_casa"]
+                    tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
+                    tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
+                    tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
                     msg = (
-                        "⚽️ 12 TIRI IN PORTA FAVORITA\n\n"
+                        "⚽ PAREGGIO PRIMO TEMPO NUOVA\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -435,14 +448,17 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
+                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
+                        f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
+                        f"Tiri fuori 2° tempo: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                     )
-                    send_msg(msg)
+                    send_msg(msg)                    
                     state["r3"] = True
 
 
@@ -514,7 +530,7 @@ def main():
                     and red_a == 0
                     and -1.5 <= handi_val <= +0.5
                     and ish == "1"
-                    and 55 <= minute <= 80
+                    and 52 <= minute <= 60
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "0-1",
@@ -525,10 +541,10 @@ def main():
                     )
                     and datt_h >= 0                 # attacchi pericolosi casa
                     and match_id in ht_shots_on
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 0
-                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0
-                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2
+                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 3
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2
+                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 2
                     and off_h >= 0                   # tiri fuori casa
                     and tot_shots_h >= 0             # tiri totali casa
                     and isinstance(p_goal, list)

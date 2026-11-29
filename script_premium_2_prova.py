@@ -1362,7 +1362,7 @@ def main():
                     and (hg, ag) in [
                         (1,0),(2,0),(3,0),(4,0),(2,1),(3,1),(3,2),(4,2),(4,3)
                     ]  
-                    and datt_h >= 40
+                    and datt_h >= 99
                     and on_h >= 4
                     and off_h >= 0
                     and tot_shots_h >= 0
@@ -1499,7 +1499,7 @@ def main():
                     and (hg, ag) in [
                         (0,0),(1,1),(1,0),(0,1),(1,2),(2,1)
                     ]    
-                    and datt_h >= 0                 # attacchi pericolosi casa
+                    and datt_h >= 99                 # attacchi pericolosi casa
                     and (                     
                         (on_h >= 3 and on_a >= 2)        # Tiri in porta
                         or
@@ -1652,7 +1652,7 @@ def main():
                     and (hg, ag) in [
                         (1,2)
                     ]    
-                    and datt_h >= 0
+                    and datt_h >= 99
                     and on_h >= 0
                     and off_h >= 0
                     and tot_shots_h >= 0
@@ -1734,7 +1734,7 @@ def main():
                     and (hg, ag) in [
                         (1,1)
                     ]    
-                    and datt_a >= 48
+                    and datt_a >= 99
                     and on_a >= 7
                     and off_a >= 7
                     and tot_shots_a >= 0
@@ -1774,7 +1774,7 @@ def main():
                     and (hg, ag) in [
                         (0,1)
                     ]    
-                    and datt_h >= 61
+                    and datt_h >= 99
                     and on_h >= 6
                     and off_h >= 0
                     and tot_shots_h >= 0
@@ -1854,7 +1854,7 @@ def main():
                     and (hg, ag) in [
                         (0,0)
                     ]    
-                    and datt_h >= 27
+                    and datt_h >= 99
                     and on_h >= 5
                     and off_h >= 0
                     and tot_shots_h >= 0
@@ -1894,7 +1894,7 @@ def main():
                     and (hg, ag) in [
                         (0,1)
                     ]    
-                    and datt_h >= 22
+                    and datt_h >= 99
                     and on_h >= 2
                     and off_h >= 7
                     and tot_shots_h >= 0
@@ -1930,7 +1930,7 @@ def main():
                             and ish == "1"
                             and 50 <= minute <= 60         # Minuto
                             and (hg, ag) == (0,0)          # Risultato
-                            and datt_h >= 0                # Attacchi pericolosi
+                            and datt_h >= 99                # Attacchi pericolosi
                             and (
                                 (on_h >= 6 and on_a >= 3)   # Tiri in porta
                                 or
@@ -1949,7 +1949,7 @@ def main():
                             and ish == "1"
                             and 50 <= minute <= 60              # Minuto
                             and (hg, ag) == (0,0)           # Risultato
-                            and datt_h >= 0                 # Attacchi pericolosi
+                            and datt_h >= 99                 # Attacchi pericolosi
                             and (
                                 (on_h >= 7 and on_a >= 3)    # Tiri in porta
                                 or
@@ -1968,7 +1968,7 @@ def main():
                             and ish == "1"
                             and 50 <= minute <= 60                # Minuto
                             and (hg, ag) == (1,0)             # Risultato
-                            and datt_h >= 0                   # Attacchi pericolosi
+                            and datt_h >= 99                   # Attacchi pericolosi
                             and (
                                 (on_h >= 3 and on_a >= 2)      # Tiri in porta
                                 or
@@ -1987,7 +1987,7 @@ def main():
                             and ish == "1"
                             and 50 <= minute <= 60                 # Minuto
                             and (hg, ag) == (2,1)              # Risultato
-                            and datt_h >= 0                    # Attacchi pericolosi
+                            and datt_h >= 99                    # Attacchi pericolosi
                             and (
                                 (on_h >= 5 and on_a >= 3)       # Tiri in porta
                                 or
@@ -2006,7 +2006,7 @@ def main():
                             and ish == "1"
                             and 50 <= minute <= 60                  # Minuto
                             and (hg, ag) == (1,0)               # Risultato
-                            and datt_h >= 0                     # Attacchi pericolosi
+                            and datt_h >= 99                     # Attacchi pericolosi
                             and (                     
                                 (on_h >= 5 and on_a >= 6)        # Tiri in porta
                                 or
@@ -2025,7 +2025,7 @@ def main():
                             and ish == "1"
                             and 50 <= minute <= 60                  # Minuto
                             and (hg, ag) == (2,1)               # Risultato
-                            and datt_h >= 0                     # Attacchi pericolosi
+                            and datt_h >= 99                     # Attacchi pericolosi
                             and (                     
                                 (on_h >= 5 and on_a >= 5)        # Tiri in porta
                                 or
@@ -2076,7 +2076,7 @@ def main():
                             and ish == "1"
                             and 50 <= minute <= 60             # Minuto
                             and (hg, ag) == (2,1)          # Risultato
-                            and datt_h >= 0                # Attacchi pericolosi
+                            and datt_h >= 99                # Attacchi pericolosi
                             and (
                                 (on_h >= 6 and on_a >= 3)   # Tiri in porta
                                 or
@@ -2095,7 +2095,7 @@ def main():
                             and ish == "1"
                             and 50 <= minute <= 60              # Minuto
                             and (hg, ag) == (0,0)           # Risultato
-                            and datt_h >= 0                 # Attacchi pericolosi
+                            and datt_h >= 99                 # Attacchi pericolosi
                             and (
                                 (on_h >= 6 and on_a >= 3)    # Tiri in porta
                                 or
@@ -2114,7 +2114,7 @@ def main():
                             and ish == "1"
                             and 50 <= minute <= 60                # Minuto
                             and (hg, ag) == (1,2)             # Risultato
-                            and datt_h >= 0                   # Attacchi pericolosi
+                            and datt_h >= 99                   # Attacchi pericolosi
                             and (
                                 (on_h >= 5 and on_a >= 7)      # Tiri in porta
                                 or
@@ -2133,7 +2133,7 @@ def main():
                             and ish == "1"
                             and 50 <= minute <= 60                 # Minuto
                             and (hg, ag) == (2,1)              # Risultato
-                            and datt_h >= 0                    # Attacchi pericolosi
+                            and datt_h >= 99                    # Attacchi pericolosi
                             and (
                                 (on_h >= 6 and on_a >= 3)       # Tiri in porta
                                 or
@@ -2152,7 +2152,7 @@ def main():
                             and ish == "1"
                             and 50 <= minute <= 60                  # Minuto
                             and (hg, ag) == (0,1)               # Risultato
-                            and datt_h >= 0                     # Attacchi pericolosi
+                            and datt_h >= 99                     # Attacchi pericolosi
                             and (                     
                                 (on_h >= 4 and on_a >= 4)        # Tiri in porta
                                 or
@@ -2171,7 +2171,7 @@ def main():
                             and ish == "1"
                             and 50 <= minute <= 60                  # Minuto
                             and (hg, ag) == (1,1)               # Risultato
-                            and datt_h >= 0                     # Attacchi pericolosi
+                            and datt_h >= 99                     # Attacchi pericolosi
                             and (                     
                                 (on_h >= 4 and on_a >= 6)        # Tiri in porta
                                 or
@@ -2224,7 +2224,7 @@ def main():
                             and (hg, ag) in [              # Risultato
                                 (1,2),(2,1)
                             ]    
-                            and datt_h >= 0                # Attacchi pericolosi
+                            and datt_h >= 99                # Attacchi pericolosi
                             and (
                                 (on_h >= 4 and on_a >= 6)   # Tiri in porta
                                 or
@@ -2245,7 +2245,7 @@ def main():
                             and (hg, ag) in [               # Risultato
                                 (0,0),(2,2)
                             ]              
-                            and datt_h >= 0                 # Attacchi pericolosi
+                            and datt_h >= 99                 # Attacchi pericolosi
                             and (
                                 (on_h >= 4 and on_a >= 7)    # Tiri in porta
                                 or
@@ -2266,7 +2266,7 @@ def main():
                             and (hg, ag) in [              # Risultato
                                 (1,1),(0,0)
                             ]    
-                            and datt_h >= 0                   # Attacchi pericolosi
+                            and datt_h >= 99                   # Attacchi pericolosi
                             and (
                                 (on_h >= 5 and on_a >= 4)      # Tiri in porta
                                 or
@@ -2287,7 +2287,7 @@ def main():
                             and (hg, ag) in [              # Risultato
                                 (1,1),(1,0)
                             ]    
-                            and datt_h >= 0                    # Attacchi pericolosi
+                            and datt_h >= 99                    # Attacchi pericolosi
                             and (
                                 (on_h >= 5 and on_a >= 4)       # Tiri in porta
                                 or
@@ -2308,7 +2308,7 @@ def main():
                             and (hg, ag) in [               # Risultato
                                 (0,0),(1,1)
                             ]    
-                            and datt_h >= 0                     # Attacchi pericolosi
+                            and datt_h >= 99                     # Attacchi pericolosi
                             and (                     
                                 (on_h >= 11 and on_a >= 5)        # Tiri in porta
                                 or
@@ -2329,7 +2329,7 @@ def main():
                             and (hg, ag) in [                   # Risultato
                                 (0,1),(1,0)
                             ]    
-                            and datt_h >= 0                     # Attacchi pericolosi
+                            and datt_h >= 99                     # Attacchi pericolosi
                             and (                     
                                 (on_h >= 6 and on_a >= 4)       # Tiri in porta
                                 or
@@ -2382,7 +2382,7 @@ def main():
                             and (hg, ag) in [              # Risultato
                                 (0,1),(1,0)
                             ]    
-                            and datt_h >= 0                # Attacchi pericolosi
+                            and datt_h >= 99                # Attacchi pericolosi
                             and (
                                 (on_h >= 6 and on_a >= 4)   # Tiri in porta
                                 or
@@ -2403,7 +2403,7 @@ def main():
                             and (hg, ag) in [               # Risultato
                                 (1,0),(0,1)
                             ]              
-                            and datt_h >= 0                 # Attacchi pericolosi
+                            and datt_h >= 99                 # Attacchi pericolosi
                             and (
                                 (on_h >= 6 and on_a >= 4)    # Tiri in porta
                                 or
@@ -2424,7 +2424,7 @@ def main():
                             and (hg, ag) in [              # Risultato
                                 (2,2),(1,0)
                             ]    
-                            and datt_h >= 0                   # Attacchi pericolosi
+                            and datt_h >= 99                   # Attacchi pericolosi
                             and (
                                 (on_h >= 6 and on_a >= 6)      # Tiri in porta
                                 or
@@ -2445,7 +2445,7 @@ def main():
                             and (hg, ag) in [              # Risultato
                                 (0,0),(2,2)
                             ]    
-                            and datt_h >= 0                    # Attacchi pericolosi
+                            and datt_h >= 99                    # Attacchi pericolosi
                             and (
                                 (on_h >= 6 and on_a >= 4)       # Tiri in porta
                                 or
@@ -2466,7 +2466,7 @@ def main():
                             and (hg, ag) in [               # Risultato
                                 (2,1),(1,2)
                             ]    
-                            and datt_h >= 0                     # Attacchi pericolosi
+                            and datt_h >= 99                     # Attacchi pericolosi
                             and (                     
                                 (on_h >= 5 and on_a >= 9)        # Tiri in porta
                                 or
@@ -2487,7 +2487,7 @@ def main():
                             and (hg, ag) in [                   # Risultato
                                 (0,1),(1,0)
                             ]    
-                            and datt_h >= 0                     # Attacchi pericolosi
+                            and datt_h >= 99                     # Attacchi pericolosi
                             and (                     
                                 (on_h >= 5 and on_a >= 4)       # Tiri in porta
                                 or
@@ -2542,7 +2542,7 @@ def main():
                     and (hg, ag) in [
                         (0,0)
                     ]    
-                    and datt_h >= 46
+                    and datt_h >= 99
                     and on_h >= 5
                     and off_h >= 0
                     and tot_shots_h >= 0

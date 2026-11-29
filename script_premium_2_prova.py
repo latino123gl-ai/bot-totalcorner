@@ -1001,8 +1001,6 @@ def main():
                     send_msg(msg)
                     state["r12"] = True
 
-                "r3_result_changed": False
-
                 # ================= ⚽ NUOVA FAVORITA PERDE 0-1/1-2 =================
                 # CONTROLLO RISULTATO SOLO REGOLA 5
                 if match_id in ht_shots_on and not state["r13_result_changed"]:

@@ -292,7 +292,7 @@ def main():
                                 "tiri_fuori_casa": off_ht_h,
                                 "tiri_fuori_ospite": off_ht_a,
                                 "risultato_pt_casa": hf_ht_h,
-                                "risultato_pt_ospite": hf_ht_a
+                                "risultato_pt_ospite": hf_ht_a,
                                 "attacchi_pericolosi_casa": dang_ht_h,
                                 "attacchi_pericolosi_ospite": dang_ht_a
                             }

@@ -1197,9 +1197,9 @@ def main():
                         "4-3"
                     )
                     and match_id in ht_shots_on
-                    and attacchi_pericolosi_casa_2t >= 18
+                    and attacchi_pericolosi_casa_2t >= 7
                     and attacchi_pericolosi_ospite_2t >= 0                    
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 0
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
                     and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0

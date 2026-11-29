@@ -397,7 +397,7 @@ def main():
                  # ================= REGOLA 1 TERMINALE =================
                 # CONTROLLO RISULTATO SOLO REGOLA 1
                 if match_id in ht_shots_on and not state["r3_result_changed"]:
-                    if (
+                if (
                         hg != ht_shots_on[match_id]["risultato_pt_casa"]
                         or ag != ht_shots_on[match_id]["risultato_pt_ospite"]
                     ):

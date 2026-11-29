@@ -402,7 +402,7 @@ def main():
                         or ag != ht_shots_on[match_id]["risultato_pt_ospite"]
                     ):
                         state["r3_result_changed"] = True
-                    if (
+                if (
                     not state["r3"]
                     and not state["r1_result_changed"]  # risultato non cambiato           
                     and not is_female_match(sex, home, away)   # solo maschi

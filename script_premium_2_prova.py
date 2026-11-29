@@ -507,13 +507,14 @@ def main():
                         state["r5_result_changed"] = True
                 if (
                     not state["r5"]                 # non ancora mandato
+                    and not state["r5_result_changed"]  # risultato non cambiato
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
                     and red_h == 0
                     and red_a == 0
                     and -1.5 <= handi_val <= +0.5
                     and ish == "1"
-                    and 49 <= minute <= 89
+                    and 55 <= minute <= 66
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "0-1",

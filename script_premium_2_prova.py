@@ -498,7 +498,7 @@ def main():
                     state["r4"] = True
 
                 # ================= ⚽ PAREGGIO PRIMO TEMPO NUOVA =================
-                # CONTROLLO RISULTATO SOLO REGOLA 2
+                # CONTROLLO RISULTATO SOLO REGOLA 5
                 if match_id in ht_shots_on and not state["r5_result_changed"]:
                     if (
                         hg != ht_shots_on[match_id]["risultato_pt_casa"]
@@ -507,13 +507,14 @@ def main():
                         state["r5_result_changed"] = True
                 if (
                     not state["r5"]                 # non ancora mandato
+                    and not state["r5_result_changed"]
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
                     and red_h == 0
                     and red_a == 0
                     and -1.5 <= handi_val <= +0.5
                     and ish == "1"
-                    and 66 <= minute <= 70
+                    and 64 <= minute <= 70
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "0-1",
@@ -528,8 +529,8 @@ def main():
                     # BLOCCO 1 - TIRI IN PORTA SECONDO TEMPO
                     and (
                         (
-                            on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1                           
-                            and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 2
+                            on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 0                           
+                            and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
                         )
                         or
                         (

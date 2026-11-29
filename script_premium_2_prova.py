@@ -505,13 +505,6 @@ def main():
                     ):
                         state["r5_result_changed"] = True
 
-                # CALCOLO TIRI SECONDO TEMPO
-                    if match_id in ht_shots_on:
-                        tiri_porta_casa_2t = on_h - ht_shots_on[match_id]["tiri_porta_casa"]
-                        tiri_porta_ospite_2t = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
-                        tiri_fuori_casa_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
-                        tiri_fuori_ospite_2t = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
-                        
                     not state["r5"]                 # non ancora mandato
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
@@ -565,7 +558,10 @@ def main():
                     and len(p_asian) == 1
                     and -1.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +0.5
                 ):
-                   
+                    tiri_porta_casa_2t = on_h - ht_shots_on[match_id]["tiri_porta_casa"]
+                    tiri_porta_ospite_2t = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
+                    tiri_fuori_casa_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
+                    tiri_fuori_ospite_2t = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
                     msg = (
                         "⚽ PAREGGIO PRIMO TEMPO NUOVA\n\n"
                         f"Lega: {league}\n"

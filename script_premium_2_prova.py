@@ -473,7 +473,7 @@ def main():
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.0
                     and isinstance(p_asian, list)
                     and len(p_asian) == 1
-                    and -1.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +0.5
+                    and -1.5 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +1.0
                 ):
                     tiri_porta_2t = on_h - ht_shots_on[match_id]["tiri_porta_casa"]
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
@@ -532,7 +532,7 @@ def main():
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.0
                     and isinstance(p_asian, list)
                     and len(p_asian) == 1
-                    and -4.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +0.5
+                    and -4.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +1.0
                 ):
                     msg = (
                         "⚽️ GIOCA 13 TIRI IN PORTA AL 62°\n\n"
@@ -594,7 +594,7 @@ def main():
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.0
                     and isinstance(p_asian, list)
                     and len(p_asian) == 1
-                    and -1.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +0.5
+                    and -1.5 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +1.0
                 ):
                     tiri_porta_2t = on_h - ht_shots_on[match_id]["tiri_porta_casa"]
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
@@ -750,7 +750,7 @@ def main():
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.0
                     and isinstance(p_asian, list)
                     and len(p_asian) == 1
-                    and -4.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +0.5
+                    and -1.5 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +1.0
                 ):
                     msg = (
                         "⚽️ GIOCA 13 TIRI IN PORTA AL 62°\n\n"

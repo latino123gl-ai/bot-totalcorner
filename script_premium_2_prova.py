@@ -168,7 +168,7 @@ def main():
                     "e-soccer" in league_str or
                     "friendlies" in league_str or
                     "international" in league_str or
-                    "mare" in league_str or
+                    "usa" in league_str or
                     "80 mins play" in league_str or
                     "paraguay" in league_str or
                     "uruguay" in league_str or

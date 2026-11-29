@@ -133,6 +133,7 @@ def main():
 
     # match_id -> {"r1": bool, "r2": bool}
     tracked = {}
+    ht_shots_on = {}
 
     while True:
         matches = get_live()

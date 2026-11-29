@@ -935,11 +935,11 @@ def main():
                         "9-9"
                     )
                     and match_id in ht_shots_on
-                    and attacchi_pericolosi_casa_2t >= 12
+                    and attacchi_pericolosi_casa_2t >= 4
                     and attacchi_pericolosi_ospite_2t >= 0                    
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0
                     and off_h >= 0                   # tiri fuori casa
                     and tot_shots_h >= 0             # tiri totali casa

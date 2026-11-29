@@ -512,7 +512,7 @@ def main():
                     and red_a == 0
                     and -1.5 <= handi_val <= +0.5
                     and ish == "1"
-                    and 59 <= minute <= 70
+                    and 66 <= minute <= 70
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "0-1",
@@ -527,26 +527,26 @@ def main():
                     # BLOCCO 1 - TIRI IN PORTA SECONDO TEMPO
                     and (
                         (
-                            (on_h - ht_shots_on[match_id]["tiri_porta_casa"]) >= 1                           
-                            and (on_a - ht_shots_on[match_id]["tiri_porta_ospite"]) >= 1
+                            on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1                           
+                            and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 2
                         )
                         or
                         (
-                            (on_h - ht_shots_on[match_id]["tiri_porta_casa"]) >= 2                           
-                            and (on_a - ht_shots_on[match_id]["tiri_porta_ospite"]) >= 1
+                            on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 0                           
+                            and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 1
                         )
                     )
 
                     # BLOCCO 2 - TIRI FUORI SECONDO TEMPO
                     and (
                         (
-                             (off_h - ht_shots_on[match_id]["tiri_fuori_casa"]) >= 2
-                             and (off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]) >= 1
+                             off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2
+                             and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 1
                         )
                         or
                         (
-                             (off_h - ht_shots_on[match_id]["tiri_fuori_casa"]) >= 1
-                             and (off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]) >= 1
+                             off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 1
+                             and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 2
                         ) 
                 )          
                     and off_h >= 0                   # tiri fuori casa

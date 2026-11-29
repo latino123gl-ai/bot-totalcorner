@@ -174,7 +174,7 @@ def main():
                     "friend" in league_str or
                     "friendly" in league_str or
                     "Beach" in league_str or
-                    "usa" in league_str):
+                    "argentina" in league_str):
                     continue
 
                 # MINUTO

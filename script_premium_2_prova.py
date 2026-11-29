@@ -103,7 +103,7 @@ def get_live():
         "token": TOTALCORNER_TOKEN,
         "type": "inplay",
         # colonne: gol, stato, nomi, sesso, attacchi, pericolosi, tiri, handicap
-        "columns": "hg,ag,status,h,a,l,start,sex,attacks,dangerousAttacks,shotOn,shotOff,asian,xg,goalLine",
+        "columns": "hg,ag,status,h,a,l,start,sex,attacks,dangerousAttacks,dang_attacks_h,shotOn,shotOff,asian,xg,goalLine",
     }
     try:
         r = requests.get(TC_URL_TODAY, params=params, timeout=15)
@@ -134,6 +134,7 @@ def main():
     # match_id -> {"r1": bool, "r2": bool}
     tracked = {}
     ht_shots_on = {}
+    ht_dangerous_attacks = {}
 
     while True:
         matches = get_live()
@@ -241,6 +242,9 @@ def main():
                 shot_on_ht = m.get("shot_on_h") or []
                 shot_off_ht = m.get("shot_off_h") or []
 
+                # ATTACCHI PERICOLOSI PRIMO TEMPO
+                dangerous_attacks_ht = m.get("dang_attacks_h") or []
+
                 # CONFIGURAZIONE GOL LINE PRE-MATCH
                 gol_line_1 = 2.5
                 gol_line_2 = 3.0
@@ -256,10 +260,10 @@ def main():
                 print(
                     f"  {league} | {home} vs {away} | {minute}' | {hg}-{ag} "
                     f"(att={att_h}-{att_a}, dang={datt_h}-{datt_a}, "
-                    f"ON={on_h}-{on_a}, OFF={off_h}-{off_a}, HANDI={handi_raw}, xG={xg_h}-{xg_a}, P_GOAL={p_goal}, P_ASIAN={p_asian}, PRIMO TEMPO={hf_hg}-{hf_ag}, ROSSI={red_h}-{red_a}, ISH={ish}, TIRI IN PORTA PT={shot_on_ht}, TIRI FUORI PT={shot_off_ht}"
+                    f"ON={on_h}-{on_a}, OFF={off_h}-{off_a}, HANDI={handi_raw}, xG={xg_h}-{xg_a}, P_GOAL={p_goal}, P_ASIAN={p_asian}, PRIMO TEMPO={hf_hg}-{hf_ag}, ROSSI={red_h}-{red_a}, ISH={ish}, TIRI IN PORTA PT={shot_on_ht}, TIRI FUORI PT={shot_off_ht}, DANGEROUS ATTACKS PT={dangerous_attacks_ht}"
                 )
 
-                # MEMORIZZAZIONE TIRI IN PORTA E FUORI PRIMO TEMPO
+                # MEMORIZZAZIONE TIRI IN PORTA/FUORI E ATTACCHI PERICOLOSI PRIMO TEMPO
                 if ish == "1" and match_id not in ht_shots_on:
                     if (isinstance(shot_on_ht, list) and len(shot_on_ht) >= 2
                         and isinstance(shot_off_ht, list) and len(shot_off_ht) >= 2):
@@ -272,6 +276,13 @@ def main():
                             hf_ht_h = int(hf_hg)
                             hf_ht_a = int(hf_ag)
 
+                            dang_ht_h = None
+                            dang_ht_a = None
+
+                            if isinstance(dangerous_attacks_ht, list) and len(dangerous_attacks_ht) >= 2:
+                                dang_ht_h = int(dangerous_attacks_ht[0])
+                                dang_ht_a = int(dangerous_attacks_ht[1])
+
                             ht_shots_on[match_id] = {
                                 "lega": league,
                                 "casa": home,
@@ -282,12 +293,15 @@ def main():
                                 "tiri_fuori_ospite": off_ht_a,
                                 "risultato_pt_casa": hf_ht_h,
                                 "risultato_pt_ospite": hf_ht_a
+                                "attacchi_pericolosi_casa": dang_ht_h,
+                                "attacchi_pericolosi_ospite": dang_ht_a
                             }
 
                             print(
                                 f"  [MEMORIZZATA FINE PT] {home} vs {away} | "
                                 f"Tiri in porta PT: {on_ht_h}-{on_ht_a} | "
                                 f"Tiri fuori PT: {off_ht_h}-{off_ht_a}"
+                                f"Attacchi pericolosi PT: {dang_ht_h}-{dang_ht_a}"
                             )
 
                         except (ValueError, TypeError):

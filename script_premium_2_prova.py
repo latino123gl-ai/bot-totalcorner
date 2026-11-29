@@ -167,7 +167,7 @@ def main():
                     "e-soccer" in league_str or
                     "friendlies" in league_str or
                     "international" in league_str or
-                    "argentina" in league_str or
+                    "mare" in league_str or
                     "80 mins play" in league_str or
                     "paraguay" in league_str or
                     "uruguay" in league_str or
@@ -527,13 +527,13 @@ def main():
                     # BLOCCO 1 - TIRI IN PORTA SECONDO TEMPO
                     and (
                         (
-                            tiri_porta_casa_2t >= 2
-                            and tiri_porta_ospite_2t >= 1
+                            tiri_porta_casa_2t >= 1                           
+                            and tiri_porta_ospite_2t >= 2
                         )
                         or
                         (
-                            tiri_porta_casa_2t >= 1
-                            and tiri_porta_ospite_2t >= 2
+                            tiri_porta_casa_2t >= 2
+                            and tiri_porta_ospite_2t >= 1
                         )
                     )
 
@@ -553,7 +553,7 @@ def main():
                     and tot_shots_h >= 0             # tiri totali casa
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1
-                    and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.0
+                    and max(float(x.strip()) for x in p_goal[0].split(",")) >= 2.0
                     and isinstance(p_asian, list)
                     and len(p_asian) == 1
                     and -1.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +0.5

@@ -322,7 +322,7 @@ def main():
                         f"{hf_hg}-{hf_ag}" == "0-0" or
                         f"{hf_hg}-{hf_ag}" == "1-1"
                     )
-                    and datt_a >= 35                 # attacchi pericolosi casa
+                    and datt_a >= 99                 # attacchi pericolosi casa
                     and on_a >= 3                    # tiri in porta casa
                     and off_a >= 0                   # tiri fuori casa
                     and tot_shots_a >= 2             # tiri totali casa
@@ -867,7 +867,7 @@ def main():
                         f"{hf_hg}-{hf_ag}" == "1-2" or
                         f"{hf_hg}-{hf_ag}" == "0-1"
                     )
-                    and datt_h >= 10
+                    and datt_h >= 99
                     and on_h >= 0
                     and off_h >= 0                 # tiri fuori porta casa
                     and tot_shots_h >= 1
@@ -1029,7 +1029,7 @@ def main():
                     send_msg(msg)
                     state["r12"] = True
 
-                # ================= ⚽ GIOCA FAVORITA PERDE 0-1/1-2 =================
+                # ================= ⚽ GIOCA FAVORITA CASA PERDE =================
                 # CONTROLLO RISULTATO SOLO REGOLA 5
                 if match_id in ht_shots_on and not state["r13_result_changed"]:
                     if (
@@ -1086,7 +1086,7 @@ def main():
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
                     msg = (
-                        "⚽ GIOCA FAVORITA PERDE 0-1/1-2\n\n"
+                        "⚽ GIOCA FAVORITA CASA PERDE\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"

@@ -584,9 +584,9 @@ def main():
                     and ht_shots_on[match_id]["tiri_porta_casa"] >= 2
                     and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1
-                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 2
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2
-                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 2
+                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 1
+                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0
                     and off_h >= 0                   # tiri fuori casa
                     and tot_shots_h >= 0             # tiri totali casa
                     and isinstance(p_goal, list)
@@ -771,7 +771,7 @@ def main():
                     send_msg(msg)
                     state["r8"] = True
 
-                # ================= ⚽ NUOVA FAVORITA PAREGGIA 0-0 =================
+                # ================= ⚽ GIOCA FAVORITA PAREGGIA 0-0 =================
                 # CONTROLLO RISULTATO SOLO REGOLA 5
                 if match_id in ht_shots_on and not state["r9_result_changed"]:
                     if (
@@ -808,7 +808,7 @@ def main():
                         "9-9"
                     )
                     and match_id in ht_shots_on
-                    and attacchi_pericolosi_casa_2t >= 13
+                    and attacchi_pericolosi_casa_2t >= 14
                     and attacchi_pericolosi_ospite_2t >= 0                    
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
@@ -828,7 +828,7 @@ def main():
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
                     msg = (
-                        "⚽ DA GIOCARE FAVORITA PAREGGIA 0-0\n\n"
+                        "⚽ GIOCA FAVORITA PAREGGIA 0-0\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -935,7 +935,7 @@ def main():
                         "9-9"
                     )
                     and match_id in ht_shots_on
-                    and attacchi_pericolosi_casa_2t >= 11
+                    and attacchi_pericolosi_casa_2t >= 12
                     and attacchi_pericolosi_ospite_2t >= 0                    
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
@@ -1066,7 +1066,7 @@ def main():
                         "1-2"
                     )
                     and match_id in ht_shots_on
-                    and attacchi_pericolosi_casa_2t >= 13
+                    and attacchi_pericolosi_casa_2t >= 14
                     and attacchi_pericolosi_ospite_2t >= 0                    
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 3
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0

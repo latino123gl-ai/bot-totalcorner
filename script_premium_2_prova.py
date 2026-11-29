@@ -432,7 +432,7 @@ def main():
                     send_msg(msg)                    
                     state["r2"] = True
                     
-                # ================= ⚽ DA GIOCARE PAREGGIO PRIMO TEMPO =================
+                # ================= ⚽ GIOCA PAREGGIO PRIMO TEMPO =================
                 # CONTROLLO RISULTATO SOLO REGOLA 5
                 if match_id in ht_shots_on and not state["r3_result_changed"]:
                     if (
@@ -480,7 +480,7 @@ def main():
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
                     msg = (
-                        "⚽ DA GIOCARE PAREGGIO PRIMO TEMPO\n\n"
+                        "⚽ GIOCA PAREGGIO PRIMO TEMPO\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -502,7 +502,7 @@ def main():
                     state["r3"] = True
 
 
-                # ================= ⚽️ 13 TIRI IN PORTA AL 62° =================
+                # ================= ⚽️ GIOCA 13 TIRI IN PORTA AL 62° =================
                 # Solo MASCHILI, handi casa +3.5..+1.5, minuto 60,
                 # pericolosi casa >= 10, tiri totali >= 1
                 if (
@@ -535,7 +535,7 @@ def main():
                     and -4.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +0.5
                 ):
                     msg = (
-                        "⚽️ 13 TIRI IN PORTA AL 62°\n\n"
+                        "⚽️ GIOCA 13 TIRI IN PORTA AL 62°\n\n"
                        f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -553,7 +553,7 @@ def main():
                     send_msg(msg)
                     state["r4"] = True
 
-                # ================= ⚽ DA GIOCARE PAREGGIO PRIMO TEMPO =================
+                # ================= ⚽ GIOCA PAREGGIO PRIMO TEMPO =================
                 # CONTROLLO RISULTATO SOLO REGOLA 5
                 if match_id in ht_shots_on and not state["r5_result_changed"]:
                     if (
@@ -601,7 +601,7 @@ def main():
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
                     msg = (
-                        "⚽ DA GIOCARE PAREGGIO PRIMO TEMPO\n\n"
+                        "⚽ GIOCA PAREGGIO PRIMO TEMPO\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -655,7 +655,7 @@ def main():
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
                     msg = (
-                        "⚽️ 12 TIRI IN PORTA FAVORITA\n\n"
+                        "⚽️ GIOCA 12 TIRI IN PORTA FAVORITA\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -753,7 +753,7 @@ def main():
                     and -4.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +0.5
                 ):
                     msg = (
-                        "⚽️ 13 TIRI IN PORTA AL 62°\n\n"
+                        "⚽️ GIOCA 13 TIRI IN PORTA AL 62°\n\n"
                        f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1011,7 +1011,7 @@ def main():
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
                     msg = (
-                        "⚽️ 12 TIRI IN PORTA FAVORITA\n\n"
+                        "⚽️ GIOCA 12 TIRI IN PORTA FAVORITA\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1134,7 +1134,7 @@ def main():
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
                     msg = (
-                        "⚽ REGOLA 20° PRIMO TEMPO\n\n"
+                        "⚽ GIOCA REGOLA 20° PRIMO TEMPO\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1276,7 +1276,7 @@ def main():
 
                 ):
                     msg = (
-                        "⚽️ REGOLA XG 2 GOL\n\n"
+                        "⚽️ GIOCA REGOLA XG 2 GOL\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1392,7 +1392,7 @@ def main():
                     send_msg(msg)
                     state["r18"] = True
 
-            # =============== ⚽️ FAVORITA 8 TIRI AL 70° ===============
+            # =============== ⚽️  GIOCA FAVORITA 8 TIRI AL 70° ===============
                 # Solo MASCHILI, casa -1.0..-2.5, minuto 59,
                 # risultati ammessi, pericolosi >= 0,
                 # tiri in porta >= 0, tiri totali >= 0
@@ -1465,7 +1465,7 @@ def main():
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
                     msg = (
-                        "⚽️ FAVORITA 8 TIRI AL 70°\n\n"
+                        "⚽️ GIOCA FAVORITA 8 TIRI AL 70°\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"

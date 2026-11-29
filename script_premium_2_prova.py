@@ -460,7 +460,7 @@ def main():
                     )
                     and datt_h >= 0                 # attacchi pericolosi casa
                     and match_id in ht_shots_on
-                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 3
+                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 2
                     and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 1
@@ -581,6 +581,8 @@ def main():
                     )
                     and datt_h >= 0                 # attacchi pericolosi casa
                     and match_id in ht_shots_on
+                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 2
+                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 2
                     and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2

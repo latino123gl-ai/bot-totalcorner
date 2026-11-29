@@ -394,58 +394,53 @@ def main():
                     send_msg(msg)
                     state["r2"] = True
 
-                 # ================= REGOLA 1 TERMINALE =================
-                # CONTROLLO RISULTATO SOLO REGOLA 1
-                if match_id in ht_shots_on and not state["r3_result_changed"]:
+                 # ================= ⚽️ 12 TIRI IN PORTA FAVORITA =================
+                # Solo MASCHILI, handi casa +3.5..+1.5, minuto 60,
+                # pericolosi casa >= 10, tiri totali >= 1
                 if (
-                        hg != ht_shots_on[match_id]["risultato_pt_casa"]
-                        or ag != ht_shots_on[match_id]["risultato_pt_ospite"]
-                    ):
-                        state["r3_result_changed"] = True
-                if (
-                    not state["r3"]
-                    and not state["r1_result_changed"]  # risultato non cambiato           
+                    not state["r3"]                 # non ancora mandato
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
-                    and -4.5 <= handi_val <= +4.5
+                    and -3.0 <= handi_val <= -0.5
+                    and red_h == 0
+                    and red_a == 0
+                    and minute in [53, 62]
                     and ish == "1"
-                    and f"{hf_hg}-{hf_ag}" in (
-                        "0-0",
-                        "0-1",
-                        "1-0",
-                        "1-1",
-                        "1-2",
-                        "2-0"
+                    and (
+                        f"{hf_hg}-{hf_ag}" == "0-0" or
+                        f"{hf_hg}-{hf_ag}" == "9-9"
                     )
-                    and 50 <= minute <= 90
-                    and datt_a >= 0                 # attacchi pericolosi casa
-                    and match_id in ht_shots_on
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1
-                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 1
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 1
-                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 1
-                    and off_a >= 0                   # tiri fuori casa
-                    and tot_shots_a >= 0             # tiri totali casa
+                    and (hg, ag) in [
+                        (0,0)
+                    ]    
+                    and datt_h >= 4              # attacchi pericolosi casa
+                    and (on_h + on_a) >= 12        # tiri in porta casa e ospite
+                    and on_h >= 5 
+                    and on_a >= 4                  # tiri in porta casa
+                    and off_h >= 0                 # tiri fuori porta casa
+                    and tot_shots_h >= 1
+                    and isinstance(p_goal, list)
+                    and len(p_goal) == 1
+                    and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.5
+                    and isinstance(p_asian, list)
+                    and len(p_asian) == 1
+                    and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
-                    tiri_porta_casa_2t = on_h - ht_shots_on[match_id]["tiri_porta_casa"]
-                    tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
-                    tiri_fuori_casa_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
-                    tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
                     msg = (
-                        "⚽ PROVA PROVA PROVA\n\n"
+                        "⚽️ 12 TIRI IN PORTA FAVORITA\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
                         f"Minuto: {minute}'\n"
-                        f"Handicap apertura casa: {handi_raw}\n\n"
+                        f"Handicap live: {handi_raw}\n\n"
+                        f"Handicap iniziale: {p_asian}\n"
+                        f"Gol line: {p_goal}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
-                        f"Attacchi totali: {att_h} - {att_a}\n\n"
-                        f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
-                        f"Tiri fuori 2° tempo: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                     )
                     send_msg(msg)
                     state["r3"] = True

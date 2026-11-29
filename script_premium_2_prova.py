@@ -527,7 +527,7 @@ def main():
                     # BLOCCO 1 - TIRI IN PORTA SECONDO TEMPO
                     and (
                         (
-                            (on_h - ht_shots_on[match_id]["tiri_porta_casa"]) >= 0                           
+                            (on_h - ht_shots_on[match_id]["tiri_porta_casa"]) >= 1                           
                             and (on_a - ht_shots_on[match_id]["tiri_porta_ospite"]) >= 1
                         )
                         or

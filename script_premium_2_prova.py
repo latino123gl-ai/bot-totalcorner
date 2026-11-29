@@ -527,26 +527,26 @@ def main():
                     # BLOCCO 1 - TIRI IN PORTA SECONDO TEMPO
                     and (
                         (
-                            tiri_porta_casa_2t >= 1                           
-                            and tiri_porta_ospite_2t >= 2
+                            (on_h - ht_shots_on[match_id]["tiri_porta_casa"]) >= 1                           
+                            and (on_a - ht_shots_on[match_id]["tiri_porta_ospite"]) >= 2
                         )
                         or
                         (
-                            tiri_porta_casa_2t >= 2
-                            and tiri_porta_ospite_2t >= 1
+                            (on_h - ht_shots_on[match_id]["tiri_porta_casa"]) >= 2                           
+                            and (on_a - ht_shots_on[match_id]["tiri_porta_ospite"]) >= 1
                         )
                     )
 
                     # BLOCCO 2 - TIRI FUORI SECONDO TEMPO
                     and (
                         (
-                             tiri_fuori_casa_2t >= 2
-                             and tiri_fuori_ospite_2t >= 1
+                             (off_h - ht_shots_on[match_id]["tiri_fuori_casa"]) >= 2
+                             and (off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]) >= 1
                         )
                         or
                         (
-                             tiri_fuori_casa_2t >= 1
-                             and tiri_fuori_ospite_2t >= 2
+                             (off_h - ht_shots_on[match_id]["tiri_fuori_casa"]) >= 1
+                             and (off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]) >= 2
                         ) 
                 )          
                     and off_h >= 0                   # tiri fuori casa

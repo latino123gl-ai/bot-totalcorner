@@ -514,7 +514,7 @@ def main():
                     and red_a == 0
                     and -1.5 <= handi_val <= +0.5
                     and ish == "1"
-                    and 55 <= minute <= 66
+                    and 55 <= minute <= 80
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "0-1",

@@ -335,8 +335,10 @@ def main():
                     and len(p_asian) == 1
                     and max(float(x.strip()) for x in p_asian[0].split(",")) >= +2.0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽ FAVORITA OSPITE PAREGGIA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -344,13 +346,12 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r1"] = True
@@ -413,8 +414,10 @@ def main():
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAVORITA OSPITE PAREGGIA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -422,7 +425,6 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
@@ -430,8 +432,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)                    
                     state["r2"] = True
@@ -483,8 +485,10 @@ def main():
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA PAREGGIO PRIMO TEMPO\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -492,15 +496,14 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2° tempo: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)                    
                     state["r3"] = True
@@ -556,8 +559,10 @@ def main():
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ GIOCA 13 TIRI IN PORTA AL 62°\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -565,15 +570,14 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2° tempo: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)                    
                     state["r4"] = True
@@ -625,8 +629,10 @@ def main():
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA PAREGGIO PRIMO TEMPO\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -634,15 +640,14 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2° tempo: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)                    
                     state["r5"] = True
@@ -709,8 +714,10 @@ def main():
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ GIOCA 12 TIRI IN PORTA FAVORITA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -718,7 +725,6 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
@@ -726,8 +732,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)                    
                     state["r6"] = True
@@ -758,8 +764,10 @@ def main():
                     and len(p_asian) == 1
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ FAVORITA CASA PAREGGIA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -767,13 +775,12 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"\
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r7"] = True
@@ -811,9 +818,11 @@ def main():
                     and len(p_asian) == 1
                     and -1.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +1.0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ GIOCA 13 TIRI IN PORTA AL 62°\n\n"
-                       f"Lega: {league}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
                         f"Minuto: {minute}'\n"
@@ -824,8 +833,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r8"] = True
@@ -888,8 +897,10 @@ def main():
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAVORITA PAREGGIA 0-0\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -897,7 +908,6 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
@@ -905,8 +915,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)                    
                     state["r9"] = True
@@ -939,8 +949,10 @@ def main():
                     and len(p_asian) == 1
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ FAVORITA CASA PERDE\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -948,13 +960,12 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r10"] = True
@@ -1017,8 +1028,10 @@ def main():
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAVORITA PAREGGIA 1-1\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1026,7 +1039,6 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
@@ -1034,13 +1046,13 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)                    
                     state["r11"] = True
 
-                # =============== 🚨 12 TIRI IN PORTA FAVORITA ===============
+                # =============== 🚨 GIOCA 12 TIRI IN PORTA FAVORITA ===============
                 # Solo MASCHILI, casa -1.0..-2.5, minuto 45,
                 # risultati ammessi, attacchi pericolosi >= 30,
                 # tiri in porta >= 4, tiri totali >= 0
@@ -1073,8 +1085,10 @@ def main():
                     and len(p_asian) == 1
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ GIOCA 12 TIRI IN PORTA FAVORITA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1086,8 +1100,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r12"] = True
@@ -1150,8 +1164,10 @@ def main():
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAVORITA CASA PERDE\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1159,7 +1175,6 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
@@ -1167,13 +1182,13 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)                    
                     state["r13"] = True
 
-                # ================= ⚽ REGOLA 20° PRIMO TEMPO =================
+                # ================= ⚽ GIOCA REGOLA 20° PRIMO TEMPO =================
                 # (come l’abbiamo testata prima, solo la favorita casa con handi -6..-1.0)
                 if (
                     not state["r14"]                 # non ancora mandato
@@ -1198,8 +1213,10 @@ def main():
                     and len(p_asian) == 1
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
-                        "⚽ GIOCA REGOLA 20° PRIMO TEMPO\n\n"
+                        "⚽️ GIOCA REGOLA 20° PRIMO TEMPO\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1207,11 +1224,11 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
+                        f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
@@ -1281,8 +1298,10 @@ def main():
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAST & FURIOUS\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1290,7 +1309,6 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
@@ -1298,13 +1316,13 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)                    
                     state["r15"] = True
 
-                # ================= ⚽️ REGOLA XG 2 GOL =================
+                # ================= ⚽️ GIOCA REGOLA XG 2 GOL =================
                 # Solo MASCHILI, handi casa +3.5..+1.5, minuto 60,
                 # pericolosi casa >= 10, tiri totali >= 1
                 if (
@@ -1338,25 +1356,24 @@ def main():
                     and isinstance(p_asian, list)
                     and len(p_asian) == 1
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -1.0
-
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
-                        "⚽️ GIOCA REGOLA XG 2 GOL\n\n"
+                        "⚽ GIOCA REGOLA XG 2 GOL\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
                         f"Minuto: {minute}'\n"
                         f"Handicap live: {handi_raw}\n\n"
-                        f"XG: {xg_h}-{xg_a}\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r16"] = True
@@ -1433,8 +1450,10 @@ def main():
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
+                    over_line = hg + ag + 0.5
                     msg = (
-                        "⚽️ GIOCA FAVORITA 8 TIRI\n\n"
+                        "⚽ GIOCA FAVORITA 8 TIRI\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1442,7 +1461,6 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
@@ -1450,8 +1468,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)                    
                     state["r17"] = True
@@ -1482,8 +1500,10 @@ def main():
                     and len(p_asian) == 1
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
-                        "⚽️ FAST & FURIOUS CASA\n\n"
+                        "⚽ FAST & FURIOUS CASA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1491,11 +1511,11 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
+                        f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
@@ -1573,8 +1593,10 @@ def main():
                     and len(p_asian) == 1
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ GIOCA FAVORITA 8 TIRI AL 70°\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1582,7 +1604,6 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
@@ -1623,8 +1644,10 @@ def main():
                     and len(p_asian) == 1
                     and -1.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +0.5
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽ PAREGGIO PRIMO TEMPO\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1632,13 +1655,12 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r20"] = True
@@ -1676,8 +1698,10 @@ def main():
                     and len(p_asian) == 1
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ FAVORITA 8 TIRI AL 70°\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1721,8 +1745,10 @@ def main():
                     and len(p_asian) == 1
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ GIOCA FAVORITA AL 75°\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1735,8 +1761,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r22"] = True
@@ -1766,8 +1792,10 @@ def main():
                     and off_h >= 0
                     and tot_shots_h >= 0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ GIOCARE IMMEDIATAMENTE XG OSPITE\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1781,8 +1809,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r23"] = True
@@ -1808,8 +1836,10 @@ def main():
                     and off_h >= 0
                     and tot_shots_h >= 1
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
-                        "⚽️ GIOCARE IMMEDIATAMENTE GOL ENTRO 59°\n\n"
+                        "⚽️ GIOCA IMMEDIATAMENTE GOL ENTRO 59°\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1821,13 +1851,13 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r24"] = True
 
-                        # ================= ⚽ PROVA PROVA PAREGGIO PRIMO TEMPO =================
+                        # ================= ⚽ GIOCA FAST & FURIOUS =================
                 # CONTROLLO RISULTATO SOLO REGOLA 5
                 if match_id in ht_shots_on and not state["r25_result_changed"]:
                     if (
@@ -1835,6 +1865,20 @@ def main():
                         or ag != ht_shots_on[match_id]["risultato_pt_ospite"]
                     ):
                         state["r25_result_changed"] = True
+
+                # CALCOLO ATTACCHI PERICOLOSI SECONDO TEMPO
+                attacchi_pericolosi_casa_2t = 0
+                attacchi_pericolosi_ospite_2t = 0
+
+                if match_id in ht_shots_on:
+                    base_dang_h = ht_shots_on[match_id]["attacchi_pericolosi_casa"]
+                    base_dang_a = ht_shots_on[match_id]["attacchi_pericolosi_ospite"]
+
+                    if base_dang_h is not None:
+                        attacchi_pericolosi_casa_2t = datt_h - base_dang_h
+
+                    if base_dang_a is not None:
+                        attacchi_pericolosi_ospite_2t = datt_a - base_dang_a
                 if (
                     not state["r25"]                 # non ancora mandato
                     and not state["r25_result_changed"]  # risultato non cambiato
@@ -1842,40 +1886,45 @@ def main():
                     and handi_val is not None
                     and red_h == 0
                     and red_a == 0
-                    and -1.0 <= handi_val <= +1.0
+                    and -2.5 <= handi_val <= -0.0
                     and ish == "1"
                     and 55 <= minute <= 60
                     and f"{hf_hg}-{hf_ag}" in (
-                        "0-0",
-                        "0-1",
                         "1-0",
-                        "1-1",
-                        "1-2",
-                        "2-1"
+                        "2-0",
+                        "3-0",
+                        "4-0",
+                        "2-1",
+                        "3-1",
+                        "4-1",
+                        "3-2",
+                        "4-2",
+                        "4-3"
                     )
-                    and datt_h >= 0                 # attacchi pericolosi casa
                     and match_id in ht_shots_on
-                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 2
-                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2
+                    and attacchi_pericolosi_casa_2t >= 5
+                    and attacchi_pericolosi_ospite_2t >= 0                    
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1
-                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 1
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0
+                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 1
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0
                     and off_h >= 0                   # tiri fuori casa
                     and tot_shots_h >= 0             # tiri totali casa
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1
-                    and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.0
+                    and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.5
                     and isinstance(p_asian, list)
                     and len(p_asian) == 1
-                    and -1.0 <= min(float(x.strip()) for x in p_asian[0].split(",")) <= +1.0
+                    and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
                     tiri_porta_2t = on_h - ht_shots_on[match_id]["tiri_porta_casa"]
                     tiri_porta_2t_ospite = on_a - ht_shots_on[match_id]["tiri_porta_ospite"]
                     tiri_fuori_2t = off_h - ht_shots_on[match_id]["tiri_fuori_casa"]
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
+                    over_line = hg + ag + 0.5
                     msg = (
-                        "⚽ PROVA PROVA PAREGGIO PRIMO TEMPO\n\n"
+                        "⚽ PROVA PROVA GIOCA FAST & FURIOUS\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1883,15 +1932,15 @@ def main():
                         f"Handicap live: {handi_raw}\n\n"
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
-                        f"ESPULSIONI: {red_h} - {red_a}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
+                        f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2° tempo: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)                    
                     state["r25"] = True
@@ -1917,8 +1966,10 @@ def main():
                     and off_h >= 0
                     and tot_shots_h >= 0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ DA GIOCARE IMMEDIATAMENTE FAVORITA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1930,8 +1981,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r26"] = True
@@ -1957,8 +2008,10 @@ def main():
                     and off_h >= 0
                     and tot_shots_h >= 0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ DA GIOCARE IMMEDIATAMENTE FAVORITA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1970,8 +2023,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r27"] = True
@@ -1997,8 +2050,10 @@ def main():
                     and off_h >= 0
                     and tot_shots_h >= 0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ DA GIOCARE IMMEDIATAMENTE FAVORITA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2010,8 +2065,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r28"] = True
@@ -2037,8 +2092,10 @@ def main():
                     and off_h >= 7
                     and tot_shots_h >= 0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ DA GIOCARE IMMEDIATAMENTE FAVORITA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2050,8 +2107,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r29"] = True
@@ -2183,8 +2240,10 @@ def main():
                     and red_a == 0
                     and -4.0 <= handi_val <= +0.5
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "DA GIOCARE METODO TIRI IN PORTA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2196,8 +2255,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r30"] = True
@@ -2329,8 +2388,10 @@ def main():
                     and red_a == 0
                     and -4.0 <= handi_val <= +0.5
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "DA GIOCARE METODO TIRI IN PORTA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2342,8 +2403,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r31"] = True
@@ -2487,8 +2548,10 @@ def main():
                     and red_a == 0
                     and -4.0 <= handi_val <= +0.5
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "DA GIOCARE PROVA TIRI IN PORTA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2500,8 +2563,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r32"] = True
@@ -2645,8 +2708,10 @@ def main():
                     and red_a == 0
                     and -4.0 <= handi_val <= +0.5
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "DA GIOCARE PROVA TIRI IN PORTA\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2658,8 +2723,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r33"] = True
@@ -2685,8 +2750,10 @@ def main():
                     and off_h >= 0
                     and tot_shots_h >= 0
                 ):
+                    over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ DA GIOCARE FAVORITA AL 75°\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2698,8 +2765,8 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
-                        f"Risultato attuale: {hg} - {ag}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
+                        f"Risultato attuale: {hg} - {ag}\n"
                     )
                     send_msg(msg)
                     state["r34"] = True

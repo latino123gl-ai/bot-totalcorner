@@ -1930,7 +1930,7 @@ def main():
                     send_msg(msg)
                     state["r24"] = True
 
-                        # ================= ⚽ GIOCA FAST & FURIOUS =================
+                       # ================= ⚽️ GIOCA 12 TIRI IN PORTA FAVORITA =================
                 # CONTROLLO RISULTATO SOLO REGOLA 5
                 if match_id in ht_shots_on and not state["r25_result_changed"]:
                     if (
@@ -1961,28 +1961,24 @@ def main():
                     and red_a == 0
                     and -2.5 <= handi_val <= -0.0
                     and ish == "1"
-                    and 55 <= minute <= 60
+                    and 55 <= minute <= 62
                     and f"{hf_hg}-{hf_ag}" in (
-                        "1-0",
-                        "2-0",
-                        "3-0",
-                        "4-0",
-                        "2-1",
-                        "3-1",
-                        "4-1",
-                        "3-2",
-                        "4-2",
-                        "4-3"
+                        "1-1",
+                        "0-0"
                     )
                     and match_id in ht_shots_on
-                    and attacchi_pericolosi_casa_2t >= 5
-                    and attacchi_pericolosi_ospite_2t >= 0                    
+                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 2
+                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 1
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
                     and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 1
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0
-                    and off_h >= 0                   # tiri fuori casa
-                    and tot_shots_h >= 0             # tiri totali casa
+                    and datt_h >= 4              # attacchi pericolosi casa
+                    and (on_h + on_a) >= 5        # tiri in porta casa e ospite
+                    and on_h >= 3 
+                    and on_a >= 1                  # tiri in porta casa
+                    and off_h >= 0                 # tiri fuori porta casa
+                    and tot_shots_h >= 1
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.5
@@ -1996,7 +1992,7 @@ def main():
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
                     over_line = hg + ag + 0.5
                     msg = (
-                        "⚽ PROVA PROVA GIOCA FAST & FURIOUS\n\n"
+                        "⚽️ PROVA PROVA GIOCA 12 TIRI IN PORTA FAVORITA\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
@@ -2006,7 +2002,6 @@ def main():
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
-                        f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2° tempo: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"

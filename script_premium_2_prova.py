@@ -1967,14 +1967,16 @@ def main():
                         "0-0"
                     )
                     and match_id in ht_shots_on
+                    and attacchi_pericolosi_casa_2t >= 1
+                    and attacchi_pericolosi_ospite_2t >= 1 
                     and ht_shots_on[match_id]["tiri_porta_casa"] >= 2
-                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 1
+                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 0
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 1
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0
                     and datt_h >= 4              # attacchi pericolosi casa
-                    and (on_h + on_a) >= 5        # tiri in porta casa e ospite
+                    and (on_h + on_a) >= 6        # tiri in porta casa e ospite
                     and on_h >= 3 
                     and on_a >= 1                  # tiri in porta casa
                     and off_h >= 0                 # tiri fuori porta casa
@@ -2002,6 +2004,7 @@ def main():
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
+                        f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2° tempo: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"

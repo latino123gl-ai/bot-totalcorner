@@ -470,7 +470,7 @@ def main():
                     and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 1
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 1
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 2
                     and off_h >= 0                   # tiri fuori casa
                     and tot_shots_h >= 0             # tiri totali casa
@@ -536,8 +536,8 @@ def main():
                         "2-1"
                     )
                     and match_id in ht_shots_on
-                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 3
-                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 3
+                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 2
+                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 1
                     and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0
@@ -615,7 +615,7 @@ def main():
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 2
                     and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2
-                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 2
+                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 1
                     and off_h >= 0                   # tiri fuori casa
                     and tot_shots_h >= 0             # tiri totali casa
                     and isinstance(p_goal, list)

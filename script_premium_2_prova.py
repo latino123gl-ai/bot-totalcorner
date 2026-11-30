@@ -434,6 +434,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)                    
                     state["r2"] = True
@@ -504,6 +505,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)                    
                     state["r3"] = True
@@ -578,6 +580,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)                    
                     state["r4"] = True
@@ -648,6 +651,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)                    
                     state["r5"] = True
@@ -734,6 +738,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)                    
                     state["r6"] = True
@@ -781,6 +786,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r7"] = True
@@ -835,6 +841,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r8"] = True
@@ -917,6 +924,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)                    
                     state["r9"] = True
@@ -966,6 +974,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r10"] = True
@@ -1048,6 +1057,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)                    
                     state["r11"] = True
@@ -1102,6 +1112,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r12"] = True
@@ -1184,6 +1195,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)                    
                     state["r13"] = True
@@ -1230,6 +1242,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r14"] = True
@@ -1318,6 +1331,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)                    
                     state["r15"] = True
@@ -1374,6 +1388,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r16"] = True
@@ -1470,6 +1485,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)                    
                     state["r17"] = True
@@ -1517,6 +1533,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r18"] = True
@@ -1609,6 +1626,7 @@ def main():
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r19"] = True
@@ -1661,6 +1679,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r20"] = True
@@ -1714,7 +1733,9 @@ def main():
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
+                        f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r21"] = True
@@ -1763,6 +1784,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r22"] = True
@@ -1811,6 +1833,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r23"] = True
@@ -1853,6 +1876,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r24"] = True
@@ -1941,6 +1965,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)                    
                     state["r25"] = True
@@ -1983,6 +2008,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r26"] = True
@@ -2025,6 +2051,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r27"] = True
@@ -2067,6 +2094,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r28"] = True
@@ -2109,6 +2137,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r29"] = True
@@ -2257,6 +2286,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r30"] = True
@@ -2405,6 +2435,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r31"] = True
@@ -2565,6 +2596,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r32"] = True
@@ -2725,6 +2757,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r33"] = True
@@ -2767,6 +2800,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
                     )
                     send_msg(msg)
                     state["r34"] = True

@@ -6,6 +6,7 @@ import requests
 TOTALCORNER_TOKEN = "3ba194aed56cca11"
 TELEGRAM_BOT_TOKEN = "8556542608:AAFJPKo0CBuFfwVfRqdkiEUrX2Rh5mNNmxQ"
 TELEGRAM_CHAT_ID = 724772537
+TELEGRAM_CHANNEL_ID = -1004324031994
 
 POLL_INTERVAL_SECONDS = 10
 
@@ -14,15 +15,16 @@ TG_URL_SEND = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}/sendMessage"
 
 
 def send_msg(text: str):
-    """Invia un messaggio al bot Telegram."""
-    try:
-        requests.post(
-            TG_URL_SEND,
-            data={"chat_id": TELEGRAM_CHAT_ID, "text": text},
-            timeout=10
-        )
-    except:
-        pass
+    """Invia un messaggio al bot Telegram e al canale."""
+    for chat_id in (TELEGRAM_CHAT_ID, TELEGRAM_CHANNEL_ID):
+        try:
+            requests.post(
+                TG_URL_SEND,
+                data={"chat_id": chat_id, "text": text},
+                timeout=10
+            )
+        except:
+            pass
 
 
 def parse_pair(lst):

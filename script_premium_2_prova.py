@@ -925,7 +925,7 @@ def main():
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
                     over_line = hg + ag + 0.5
                     msg = (
-                        "⚽ GIOCA FAVORITA PAREGGIA 0-0\n\n"
+                        "⚽ GIOCA FAVORITA PAREGGIA\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
@@ -1064,7 +1064,7 @@ def main():
                     tiri_fuori_2t_ospite = off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]
                     over_line = hg + ag + 0.5
                     msg = (
-                        "⚽ GIOCA FAVORITA PAREGGIA 1-1\n\n"
+                        "⚽ GIOCA FAVORITA PAREGGIA\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
@@ -2107,7 +2107,7 @@ def main():
                     and len(p_asian) == 1
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
-                    over_line = hg + ag + 0.5
+                    over_line = hg + ag + 1.5
                     msg = (
                         "⚽️ GIOCA FAVORITA 1-0 1°T\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n\n"

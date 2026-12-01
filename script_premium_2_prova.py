@@ -326,7 +326,7 @@ def main():
                     )
                     and datt_a >= 35                 # attacchi pericolosi casa
                     and on_a >= 4                    # tiri in porta casa
-                    and off_a >= 3                   # tiri fuori casa
+                    and off_a >= 4                   # tiri fuori casa
                     and tot_shots_a >= 9             # tiri totali casa
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1

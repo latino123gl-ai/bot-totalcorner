@@ -1277,7 +1277,7 @@ def main():
                         f"Tiri totali casa: {tot_shots_h}\n"
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        f"✅ GIOCARE OVER {over_line:.1f} 1°T\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -1972,14 +1972,14 @@ def main():
                     and 55 <= minute <= 62
                     and f"{hf_hg}-{hf_ag}" in (
                         "1-1",
-                        "1-1"
+                        "1-0"
                     )
                     and match_id in ht_shots_on
                     and attacchi_pericolosi_casa_2t >= 1
                     and attacchi_pericolosi_ospite_2t >= 1 
                     and ht_shots_on[match_id]["tiri_porta_casa"] >= 1
                     and ht_shots_on[match_id]["tiri_porta_ospite"] >= 0
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 0
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
                     and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 1
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0

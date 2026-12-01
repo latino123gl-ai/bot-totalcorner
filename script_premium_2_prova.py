@@ -903,14 +903,16 @@ def main():
                         "9-9"
                     )
                     and match_id in ht_shots_on
-                    and attacchi_pericolosi_casa_2t >= 14
-                    and attacchi_pericolosi_ospite_2t >= 0 
-                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 2
-                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 0
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2
-                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2
-                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0
+                    and attacchi_pericolosi_casa_2t >= 14                        # Attacchi pericolosi casa 2° tempo
+                    and attacchi_pericolosi_ospite_2t >= 0                       # Attacchi pericolosi ospite 2° tempo
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2     # Tiri in porta casa 2° tempo
+                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0   # Tiri in porta ospite 2° tempo
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2    # Tiri fuori casa 2° tempo
+                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0  # Tiri fuori ospite 2° tempo
+                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 2            # Tiri in porta casa 1° tempo
+                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 0          # Tiri in porta ospite 1° tempo
+                    and ht_shots_on[match_id]["tiri_totali_casa"] >= 0           # Tiri totali casa 1° tempo
+                    and ht_shots_on[match_id]["tiri_totali_ospite"] >= 0         # Tiri totali ospite 1° tempo
                     and off_h >= 0                   # tiri fuori casa
                     and tot_shots_h >= 0             # tiri totali casa
                     and isinstance(p_goal, list)
@@ -1037,17 +1039,19 @@ def main():
                     and 55 <= minute <= 60
                     and f"{hf_hg}-{hf_ag}" in (
                         "1-1",
-                        "9-9"
+                        "2-2"
                     )
                     and match_id in ht_shots_on
-                    and attacchi_pericolosi_casa_2t >= 12
-                    and attacchi_pericolosi_ospite_2t >= 0
-                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 2
-                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 0
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2
-                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2
-                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0
+                    and attacchi_pericolosi_casa_2t >= 13                          # Attacchi pericolosi casa 2° tempo
+                    and attacchi_pericolosi_ospite_2t >= 0                         # Attacchi pericolosi ospite 2° tempo
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2       # Tiri in porta casa 2° tempo
+                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0     # Tiri in porta ospite 2° tempo
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2      # Tiri fuori casa 2° tempo
+                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0    # Tiri fuori ospite 2° tempo
+                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 2              # Tiri in porta casa 1° tempo
+                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 0            # Tiri in porta ospite 1° tempo
+                    and ht_shots_on[match_id]["tiri_totali_casa"] >= 0             # Tiri totali casa 1° tempo
+                    and ht_shots_on[match_id]["tiri_totali_ospite"] >= 0           # Tiri totali ospite 1° tempo
                     and off_h >= 0                   # tiri fuori casa
                     and tot_shots_h >= 0             # tiri totali casa
                     and isinstance(p_goal, list)
@@ -1073,12 +1077,13 @@ def main():
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
-                        f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
-                        f"Tiri in porta 2° tempo: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
-                        f"Tiri fuori 2° tempo: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
+                        f"Attacchi pericolosi 2°T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
+                        f"Tiri in porta 2°T: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
+                        f"Tiri fuori 2°T: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Tiri totali casa: {tot_shots_h}\n"
+                        f"Tiri totali casa 1°T: {ht_shots_on[match_id]['tiri_totali_casa']}\n"
                         f"Risultato primo tempo: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"

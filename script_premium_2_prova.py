@@ -293,6 +293,8 @@ def main():
                                 "tiri_porta_ospite": on_ht_a,
                                 "tiri_fuori_casa": off_ht_h,
                                 "tiri_fuori_ospite": off_ht_a,
+                                "tiri_totali_casa": on_ht_h + off_ht_h,
+                                "tiri_totali_ospite": on_ht_a + off_ht_a,
                                 "risultato_pt_casa": hf_ht_h,
                                 "risultato_pt_ospite": hf_ht_a,
                                 "attacchi_pericolosi_casa": dang_ht_h,
@@ -302,7 +304,8 @@ def main():
                             print(
                                 f"  [MEMORIZZATA FINE PT] {home} vs {away} | "
                                 f"Tiri in porta PT: {on_ht_h}-{on_ht_a} | "
-                                f"Tiri fuori PT: {off_ht_h}-{off_ht_a}"
+                                f"Tiri fuori PT: {off_ht_h}-{off_ht_a} | "
+                                f"Tiri totali PT: {on_ht_h + off_ht_h}-{on_ht_a + off_ht_a} | "
                                 f"Attacchi pericolosi PT: {dang_ht_h}-{dang_ht_a}"
                             )
 
@@ -1376,8 +1379,8 @@ def main():
                     and handi_val is not None
                     and xg_h is not None
                     and xg_a is not None
-                    and float(xg_h) >= 1.30       # XG CASA
-                    and float(xg_a) >= 1.30       # XG OSPITE 
+                    and float(xg_h) >= 1.20       # XG CASA
+                    and float(xg_a) >= 1.20       # XG OSPITE 
                     and -3.5 <= handi_val <= -0.0
                     and red_h == 0
                     and red_a == 0
@@ -1397,12 +1400,12 @@ def main():
                     and tot_shots_h >= 1
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1
-                    and max(float(x.strip()) for x in p_goal[0].split(",")) >= 4.0
+                    and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.5
                     and isinstance(p_asian, list)
                     and len(p_asian) == 1
                     and min(float(x.strip()) for x in p_asian[0].split(",")) <= -1.0
                 ):
-                    over_line = hg + ag + 0.5
+                    over_line = hg + ag + 1.5
                     msg = (
                         "⚽ GIOCA REGOLA XG 2 GOL\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n\n"
@@ -2827,37 +2830,42 @@ def main():
                     send_msg(msg)
                     state["r33"] = True
 
-                    # =============== ⚽️ DA GIOCARE FAVORITA AL 75° ===============
+                   # =============== ⚽️ ESPULSIONE OSPITE ENTRO IL 15° ===============
                 # Solo MASCHILI, casa -1.0..-2.5, minuto 59,
                 # risultati ammessi, pericolosi >= 0,
                 # tiri in porta >= 0, tiri totali >= 0
                 if (
                     not state["r34"]                      # non ancora mandato
-                    and "Maccabi" in home                    
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
+                    and -3.5 <= handi_val <= -0.5
                     and red_h == 0
-                    and red_a == 0
-                    and -4.0 <= handi_val <= -0.0
-                    and minute in [53]
+                    and red_a == 1
+                    and 1 <= minute <= 15
                     and (hg, ag) in [
-                        (0,0)
-                    ]    
-                    and datt_h >= 99
-                    and on_h >= 5
-                    and off_h >= 0
+                        (0,0),(1,1),(1,0),(0,1)
+                    ]  
+                    and datt_h >= 0
+                    and on_h >= 0
+                    and off_h >= 0                 # tiri fuori porta casa
                     and tot_shots_h >= 0
+                    and isinstance(p_goal, list)
+                    and len(p_goal) == 1
+                    and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.0
+                    and isinstance(p_asian, list)
+                    and len(p_asian) == 1
+                    and min(float(x.strip()) for x in p_asian[0].split(",")) <= -1.5
                 ):
-                    over_line = hg + ag + 0.5
+                    over_line = hg + ag + 1.5
                     msg = (
-                        "⚽️ DA GIOCARE FAVORITA AL 75°\n\n"
+                        "⚽️ GIOCA ESPULSIONE OSPITE ENTRO IL 15°\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
                         f"Minuto: {minute}'\n"
                         f"Handicap live: {handi_raw}\n\n"
-                        f"Handicap iniziale: {p_asian}\n"
+                        f"Handicap iniziale: {p_asian}\n"\
                         f"Gol line: {p_goal}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
                         f"Tiri in porta: {on_h} - {on_a}\n"

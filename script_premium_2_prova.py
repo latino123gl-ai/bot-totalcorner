@@ -312,7 +312,7 @@ def main():
                         except (ValueError, TypeError):
                             pass
 
-                # ================= ⚽ FAVORITA OSPITE PAREGGIA =================
+                # ================= ⚽ GIOCA FAVORITA OSPITE PAREGGIA AL 75° =================
                 # (come l’abbiamo testata prima, solo la favorita casa con handi -6..-1.0)
                 if (
                     not state["r1"]                 # non ancora mandato
@@ -327,10 +327,10 @@ def main():
                         f"{hf_hg}-{hf_ag}" == "0-0" or
                         f"{hf_hg}-{hf_ag}" == "1-1"
                     )
-                    and datt_a >= 99                 # attacchi pericolosi casa
-                    and on_a >= 3                    # tiri in porta casa
-                    and off_a >= 0                   # tiri fuori casa
-                    and tot_shots_a >= 2             # tiri totali casa
+                    and datt_a >= 35                 # attacchi pericolosi casa
+                    and on_a >= 4                    # tiri in porta casa
+                    and off_a >= 3                   # tiri fuori casa
+                    and tot_shots_a >= 9             # tiri totali casa
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.5
@@ -340,7 +340,7 @@ def main():
                 ):
                     over_line = hg + ag + 0.5
                     msg = (
-                        "⚽ FAVORITA OSPITE PAREGGIA\n\n"
+                        "GIOCA FAVORITA OSPITE PAREGGIA AL 75°\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"

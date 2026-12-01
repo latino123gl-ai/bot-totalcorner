@@ -337,7 +337,7 @@ def main():
                 ):
                     over_line = hg + ag + 0.5
                     msg = (
-                        "GIOCA FAVORITA OSPITE PAREGGIA AL 75°\n\n"
+                        "GIOCA FAVORITA OSPITE AL 75°\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
@@ -1814,7 +1814,7 @@ def main():
                 ):
                     over_line = hg + ag + 0.5
                     msg = (
-                        "⚽️ GIOCA FAVORITA AL 75°\n\n"
+                        "⚽️ GIOCA FAVORITA CASA AL 75°\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"

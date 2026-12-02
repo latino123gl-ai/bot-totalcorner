@@ -1401,12 +1401,10 @@ def main():
                     and ish == "0"
                     and minute in [44]
                     and (
-                        f"{hf_hg}-{hf_ag}" == "3-3" or
                         f"{hf_hg}-{hf_ag}" == "0-1" or
                         f"{hf_hg}-{hf_ag}" == "1-1" or
-                        f"{hf_hg}-{hf_ag}" == "2-2" or
                         f"{hf_hg}-{hf_ag}" == "1-2" or
-                        f"{hf_hg}-{hf_ag}" == "2-3"
+                        f"{hf_hg}-{hf_ag}" == "2-2"
                     )
                     and datt_h >= 10
                     and on_h >= 0

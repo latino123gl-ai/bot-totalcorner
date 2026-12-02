@@ -324,10 +324,10 @@ def main():
                         f"{hf_hg}-{hf_ag}" == "0-0" or
                         f"{hf_hg}-{hf_ag}" == "1-1"
                     )
-                    and datt_a >= 35                 # attacchi pericolosi casa
-                    and on_a >= 4                    # tiri in porta casa
-                    and off_a >= 4                   # tiri fuori casa
-                    and tot_shots_a >= 9             # tiri totali casa
+                    and datt_a >= 35                 # attacchi pericolosi ospite
+                    and on_a >= 4                    # tiri in porta ospite
+                    and off_a >= 4                   # tiri fuori ospite
+                    and tot_shots_a >= 9             # tiri totali ospite
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.5
@@ -396,14 +396,14 @@ def main():
                         "1-1"
                     )
                     and match_id in ht_shots_on
-                    and attacchi_pericolosi_casa_2t >= 0
-                    and attacchi_pericolosi_ospite_2t >= 13 
-                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 0
-                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 0
-                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 3
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0
-                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0
+                    and attacchi_pericolosi_casa_2t >= 0                          # Attacchi pericolosi casa 2°T    
+                    and attacchi_pericolosi_ospite_2t >= 13                       # Attacchi pericolosi ospite 2°T          
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 0      # Tiri in porta casa 2°T
+                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 3    # Tiri in porta ospite 2°T
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0     # Tiri fuori casa 2°T
+                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0   # Tiri fuori ospite 2°T
+                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 0             # Tiri in porta casa 1°T
+                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 3           # Tiri in porta ospite 1°T
                     and off_h >= 0                   # tiri fuori casa
                     and tot_shots_h >= 0             # tiri totali casa
                     and isinstance(p_goal, list)
@@ -544,18 +544,18 @@ def main():
                         "2-1"
                     )
                     and match_id in ht_shots_on
-                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 2
-                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1
-                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 1
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0
-                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0
-                    and datt_h >= 4                 # attacchi pericolosi casa
-                    and (on_h + on_a) >= 13        # tiri in porta casa e ospite
-                    and on_h >= 5 
-                    and on_a >= 4                  # tiri in porta casa
-                    and off_h >= 0                 # tiri fuori porta casa
-                    and tot_shots_h >= 1
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1        # Tiri in porta casa 2°T
+                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 1      # Tiri in porta ospite 2°T
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0       # Tiri fuori casa 2°T
+                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0     # Tiri fuori ospite 2°T
+                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 2               # Tiri in porta casa 1°T
+                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2             # Tiri in porta ospite 1°T
+                    and datt_h >= 4                # attacchi pericolosi casa live
+                    and (on_h + on_a) >= 13        # tiri in porta casa e ospite live
+                    and on_h >= 5                  # tiri in porta casa live
+                    and on_a >= 4                  # tiri in porta ospite live
+                    and off_h >= 0                 # tiri fuori porta casa live
+                    and tot_shots_h >= 1           # tiri totali casa live
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.0
@@ -618,7 +618,7 @@ def main():
                         "1-2",
                         "2-1"
                     )
-                    and datt_h >= 0                 # attacchi pericolosi casa
+                    and datt_h >= 0                                               # attacchi pericolosi casa
                     and match_id in ht_shots_on
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1      # Tiri in porta casa 2°T
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 2    # Tiri in porta ospite 2°T
@@ -626,8 +626,8 @@ def main():
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 2   # Tiri fuori ospite 2°T
                     and ht_shots_on[match_id]["tiri_porta_casa"] >= 2             # Tiri in porta casa 1°T
                     and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2           # Tiri in porta ospite 1°T
-                    and off_h >= 0                   # tiri fuori casa
-                    and tot_shots_h >= 0             # tiri totali casa
+                    and off_h >= 0                   # tiri fuori casa live
+                    and tot_shots_h >= 0             # tiri totali casa live
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.0
@@ -710,12 +710,12 @@ def main():
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0    # Tiri fuori ospite 2°T
                     and ht_shots_on[match_id]["tiri_porta_casa"] >= 2              # Tiri in porta casa 1°T
                     and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2            # Tiri in porta ospite 1°T
-                    and datt_h >= 4              # attacchi pericolosi casa
-                    and (on_h + on_a) >= 12        # tiri in porta casa e ospite
-                    and on_h >= 5 
-                    and on_a >= 4                  # tiri in porta casa
-                    and off_h >= 0                 # tiri fuori porta casa
-                    and tot_shots_h >= 1
+                    and datt_h >= 4                # attacchi pericolosi casa live
+                    and (on_h + on_a) >= 12        # tiri in porta casa e ospite live
+                    and on_h >= 5                  # tiri in porta casa live
+                    and on_a >= 4                  # tiri in porta ospite live
+                    and off_h >= 0                 # tiri fuori porta casa live
+                    and tot_shots_h >= 1           # tiri totali casa live
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.5
@@ -908,8 +908,8 @@ def main():
                     and ht_shots_on[match_id]["tiri_porta_ospite"] >= 0          # Tiri in porta ospite 1°T
                     and ht_shots_on[match_id]["tiri_totali_casa"] >= 0           # Tiri totali casa 1°T
                     and ht_shots_on[match_id]["tiri_totali_ospite"] >= 0         # Tiri totali ospite 1°T
-                    and off_h >= 0                   # tiri fuori casa
-                    and tot_shots_h >= 0             # tiri totali casa
+                    and off_h >= 0                   # tiri fuori casa live
+                    and tot_shots_h >= 0             # tiri totali casa live
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.0

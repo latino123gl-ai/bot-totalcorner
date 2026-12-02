@@ -311,23 +311,57 @@ def main():
 
                 # ================= ⚽ GIOCA FAVORITA OSPITE PAREGGIA AL 75° =================
                 # (come l’abbiamo testata prima, solo la favorita casa con handi -6..-1.0)
+                # CONTROLLO RISULTATO SOLO REGOLA 5
+                if match_id in ht_shots_on and not state["r1_result_changed"]:
+                    if (
+                        hg != ht_shots_on[match_id]["risultato_pt_casa"]
+                        or ag != ht_shots_on[match_id]["risultato_pt_ospite"]
+                    ):
+                        state["r1_result_changed"] = True
+
+                # CALCOLO ATTACCHI PERICOLOSI SECONDO TEMPO
+                attacchi_pericolosi_casa_2t = 0
+                attacchi_pericolosi_ospite_2t = 0
+
+                if match_id in ht_shots_on:
+                    base_dang_h = ht_shots_on[match_id]["attacchi_pericolosi_casa"]
+                    base_dang_a = ht_shots_on[match_id]["attacchi_pericolosi_ospite"]
+
+                    if base_dang_h is not None:
+                        attacchi_pericolosi_casa_2t = datt_h - base_dang_h
+
+                    if base_dang_a is not None:
+                        attacchi_pericolosi_ospite_2t = datt_a - base_dang_a
                 if (
                     not state["r1"]                 # non ancora mandato
+                    and not state["r1_result_changed"]  # risultato non cambiato
                     and not is_female_match(sex, home, away)   # solo maschi
                     and handi_val is not None
                     and red_h == 0
                     and red_a == 0
                     and +0.5 <= handi_val <= +4.0
-                    and ish == "0"
-                    and minute in [44]
-                    and (
-                        f"{hf_hg}-{hf_ag}" == "0-0" or
-                        f"{hf_hg}-{hf_ag}" == "1-1"
+                    and ish == "1"
+                    and minute in [53]
+                    and f"{hf_hg}-{hf_ag}" in (
+                        "0-0",
+                        "1-1"
                     )
-                    and datt_a >= 35                 # attacchi pericolosi ospite
-                    and on_a >= 4                    # tiri in porta ospite
-                    and off_a >= 4                   # tiri fuori ospite
-                    and tot_shots_a >= 9             # tiri totali ospite
+                    and attacchi_pericolosi_casa_2t >= 0                            # Attacchi pericolosi casa 2°T    
+                    and attacchi_pericolosi_ospite_2t >= 5                         # Attacchi pericolosi ospite 2°T          
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 0        # Tiri in porta casa 2°T
+                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 1      # Tiri in porta ospite 2°T
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0       # Tiri fuori casa 2°T
+                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 1     # Tiri fuori ospite 2°T
+                    and ht_shots_on[match_id]["attacchi_pericolosi_casa"] >= 0      # Attacchi pericolosi casa 1°T
+                    and ht_shots_on[match_id]["attacchi_pericolosi_ospite"] >= 35   # Attacchi pericolosi ospite 1°T
+                    and ht_shots_on[match_id]["tiri_porta_casa"] >= 0               # Tiri in porta casa 1°T
+                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 4             # Tiri in porta ospite 1°T
+                    and ht_shots_on[match_id]["tiri_totali_casa"] >= 0              # Tiri totali casa 1°T
+                    and ht_shots_on[match_id]["tiri_totali_ospite"] >= 8            # Tiri totali ospite 1°T
+                    and datt_a >= 0                 # attacchi pericolosi ospite
+                    and on_a >= 0                    # tiri in porta ospite
+                    and off_a >= 0                   # tiri fuori ospite
+                    and tot_shots_a >= 0             # tiri totali ospite
                     and isinstance(p_goal, list)
                     and len(p_goal) == 1
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.5
@@ -347,6 +381,12 @@ def main():
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
                         f"Attacchi peric. live: {datt_h} - {datt_a}\n"
+                        f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
+                        f"Tiri in porta 2°T: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
+                        f"Tiri fuori 2°T: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
+                        f"Attacchi pericolosi 1°T: {ht_shots_on[match_id]['attacchi_pericolosi_casa']}-{ht_shots_on[match_id]['attacchi_pericolosi_ospite']}\n"
+                        f"Tiri in porta 1°T: {ht_shots_on[match_id]['tiri_porta_casa']}-{ht_shots_on[match_id]['tiri_porta_ospite']}\n"
+                        f"Tiri fuori 1°T: {ht_shots_on[match_id]['tiri_fuori_casa']}-{ht_shots_on[match_id]['tiri_fuori_ospite']}\n"
                         f"Tiri in porta live: {on_h} - {on_a}\n"
                         f"Tiri fuori live: {off_h} - {off_a}\n"
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"

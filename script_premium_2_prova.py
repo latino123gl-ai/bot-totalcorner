@@ -374,7 +374,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "GIOCA FAVORITA OSPITE AL 75°\n\n"
-                        f"✅ OVER {over_line:.1f} al Minuto 75\n\n"
+                        f"✅ OVER {over_line:.1f} al Minuto 75\n"
+                        "🔴 GIOCARE 5 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -383,9 +384,10 @@ def main():
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
                         f"Attacchi peric. live: {datt_h} - {datt_a}\n"
-                        f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
+                        f"Attacchi pericolosi 2°T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2°T: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2°T: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
+                        f"Tiri totali 2°T: {(on_h - ht_shots_on[match_id]['tiri_porta_casa']) + (off_h - ht_shots_on[match_id]['tiri_fuori_casa'])}-{(on_a - ht_shots_on[match_id]['tiri_porta_ospite']) + (off_a - ht_shots_on[match_id]['tiri_fuori_ospite'])}\n"
                         f"Attacchi pericolosi 1°T: {ht_shots_on[match_id]['attacchi_pericolosi_casa']}-{ht_shots_on[match_id]['attacchi_pericolosi_ospite']}\n"
                         f"Tiri in porta 1°T: {ht_shots_on[match_id]['tiri_porta_casa']}-{ht_shots_on[match_id]['tiri_porta_ospite']}\n"
                         f"Tiri fuori 1°T: {ht_shots_on[match_id]['tiri_fuori_casa']}-{ht_shots_on[match_id]['tiri_fuori_ospite']}\n"
@@ -394,6 +396,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ OVER {over_line:.1f} al minuto 75\n"
+                        "🔴 GIOCARE 5 💶\n\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -463,7 +466,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAVORITA OSPITE PAREGGIA\n\n"
-                        f"✅ OVER {over_line:.1f} al Minuto 85\n\n"
+                        f"✅ OVER {over_line:.1f} al Minuto 85\n"
+                        "🔴 GIOCARE 10 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -472,7 +476,7 @@ def main():
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
                         f"Attacchi peric. live: {datt_h} - {datt_a}\n"
-                        f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
+                        f"Attacchi pericolosi 2°T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2°T: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2°T: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Attacchi pericolosi 1°T: {ht_shots_on[match_id]['attacchi_pericolosi_casa']}-{ht_shots_on[match_id]['attacchi_pericolosi_ospite']}\n"
@@ -483,6 +487,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ OVER {over_line:.1f} a Minuto 85\n"
+                        "🔴 GIOCARE 10 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -538,7 +543,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA PAREGGIO PRIMO TEMPO\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -554,6 +560,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -614,7 +621,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ GIOCA 13 TIRI IN PORTA AL 62°\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -630,6 +638,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -685,7 +694,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA PAREGGIO PRIMO TEMPO\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -701,6 +711,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -772,7 +783,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ GIOCA 12 TIRI IN PORTA FAVORITA\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -781,7 +793,7 @@ def main():
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
                         f"Attacchi peric. live: {datt_h} - {datt_a}\n"
-                        f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
+                        f"Attacchi pericolosi 2°T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2°T: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2°T: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Tiri in porta live: {on_h} - {on_a}\n"
@@ -789,6 +801,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -880,7 +893,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ GIOCA 13 TIRI IN PORTA AL 62°\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -894,6 +908,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -965,7 +980,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAVORITA PAREGGIA\n\n"
-                        f"✅ OVER {over_line:.1f} al Minuto 85\n\n"
+                        f"✅ OVER {over_line:.1f} al Minuto 85\n"
+                        "🔴 GIOCARE 25 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -974,7 +990,7 @@ def main():
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
                         f"Attacchi peric. live: {datt_h} - {datt_a}\n"
-                        f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
+                        f"Attacchi pericolosi 2°T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2°T: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2°T: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Attacchi pericolosi 1°T: {ht_shots_on[match_id]['attacchi_pericolosi_casa']}-{ht_shots_on[match_id]['attacchi_pericolosi_ospite']}\n"
@@ -985,6 +1001,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ OVER {over_line:.1f} al Minuto 85\n"
+                        "🔴 GIOCARE 25 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -1107,7 +1124,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAVORITA PAREGGIA\n\n"
-                        f"✅ OVER {over_line:.1f} al Minuto 85\n\n"
+                        f"✅ OVER {over_line:.1f} al Minuto 85\n"
+                        "🔴 GIOCARE 25 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1128,6 +1146,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ OVER {over_line:.1f} al Minuto 85\n"
+                        "🔴 GIOCARE 25 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -1255,7 +1274,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAVORITA CASA PERDE\n\n"
-                        f"✅ OVER {over_line:.1f} al Minuto 85\n\n"
+                        f"✅ OVER {over_line:.1f} al Minuto 85\n"
+                        "🔴 GIOCARE 25 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1264,7 +1284,7 @@ def main():
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
                         f"Attacchi peric. live: {datt_h} - {datt_a}\n"
-                        f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
+                        f"Attacchi pericolosi 2°T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2°T: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2°T: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Attacchi pericolosi 1°T: {ht_shots_on[match_id]['attacchi_pericolosi_casa']}-{ht_shots_on[match_id]['attacchi_pericolosi_ospite']}\n"
@@ -1275,6 +1295,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ OVER {over_line:.1f} al Minuto 85\n"
+                        "🔴 GIOCARE 25 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -1309,7 +1330,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽️ GIOCA REGOLA 20° PRIMO TEMPO\n\n"
-                        f"✅ OVER {over_line:.1f} PRIMO TEMPO\n\n"
+                        f"✅ OVER {over_line:.1f} PRIMO TEMPO\n"
+                        "🔴 GIOCARE 5 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1323,6 +1345,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ OVER {over_line:.1f} PRIMO TEMPO\n"
+                        "🔴 GIOCARE 5 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -1400,7 +1423,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAST & FURIOUS\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f} al Minuto 85\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f} al Minuto 85\n"
+                        "🔴 GIOCARE 25 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1409,7 +1433,7 @@ def main():
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
                         f"Attacchi pericolosi: {datt_h} - {datt_a}\n"
-                        f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
+                        f"Attacchi pericolosi 2°T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2°T: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2°T: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
                         f"Attacchi pericolosi 1°T: {ht_shots_on[match_id]['attacchi_pericolosi_casa']}-{ht_shots_on[match_id]['attacchi_pericolosi_ospite']}\n"
@@ -1420,6 +1444,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f} al Minuto 85\n"
+                        "🔴 GIOCARE 25 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -1435,8 +1460,8 @@ def main():
                     and handi_val is not None
                     and xg_h is not None
                     and xg_a is not None
-                    and float(xg_h) >= 1.20       # XG CASA
-                    and float(xg_a) >= 1.20       # XG OSPITE 
+                    and float(xg_h) >= 1.30       # XG CASA
+                    and float(xg_a) >= 1.30       # XG OSPITE 
                     and -3.5 <= handi_val <= -0.0
                     and red_h == 0
                     and red_a == 0
@@ -1462,7 +1487,8 @@ def main():
                     over_line = hg + ag + 1.5
                     msg = (
                         "⚽ GIOCA REGOLA XG 2 GOL\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1476,6 +1502,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -1559,7 +1586,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAVORITA 8 TIRI\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 5 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1579,6 +1607,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 5 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -1907,7 +1936,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAVORITA PAREGGIA AL 75\n\n"
-                        f"✅ OVER {over_line:.1f} al Minuto 75\n\n"
+                        f"✅ OVER {over_line:.1f} al Minuto 75\n"
+                        "🔴 GIOCARE 5 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -1916,9 +1946,10 @@ def main():
                         f"Handicap iniziale: {p_asian}\n"
                         f"Gol line: {p_goal}\n"
                         f"Attacchi peric. live: {datt_h} - {datt_a}\n"
-                        f"Attacchi pericolosi 2T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
+                        f"Attacchi pericolosi 2°T: {attacchi_pericolosi_casa_2t}-{attacchi_pericolosi_ospite_2t}\n"
                         f"Tiri in porta 2°T: {tiri_porta_2t}-{tiri_porta_2t_ospite}\n"
                         f"Tiri fuori 2°T: {tiri_fuori_2t}-{tiri_fuori_2t_ospite}\n"
+                        f"Tiri totali 2°T: {(on_h - ht_shots_on[match_id]['tiri_porta_casa']) + (off_h - ht_shots_on[match_id]['tiri_fuori_casa'])}-{(on_a - ht_shots_on[match_id]['tiri_porta_ospite']) + (off_a - ht_shots_on[match_id]['tiri_fuori_ospite'])}\n"
                         f"Attacchi pericolosi 1°T: {ht_shots_on[match_id]['attacchi_pericolosi_casa']}-{ht_shots_on[match_id]['attacchi_pericolosi_ospite']}\n"
                         f"Tiri in porta 1°T: {ht_shots_on[match_id]['tiri_porta_casa']}-{ht_shots_on[match_id]['tiri_porta_ospite']}\n"
                         f"Tiri fuori 1°T: {ht_shots_on[match_id]['tiri_fuori_casa']}-{ht_shots_on[match_id]['tiri_fuori_ospite']}\n"
@@ -1927,6 +1958,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ OVER {over_line:.1f} al Minuto 75\n"
+                        "🔴 GIOCARE 5 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -2076,7 +2108,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA PAREGGIO PRIMO TEMPO\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2092,6 +2125,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -2147,7 +2181,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA PAREGGIO PRIMO TEMPO\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2163,6 +2198,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -2198,7 +2234,8 @@ def main():
                     over_line = hg + ag + 1.5
                     msg = (
                         "⚽️ GIOCA FAVORITA 1-0 1°T\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 5 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2212,6 +2249,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 5 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -2264,7 +2302,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA PAREGGIO PRIMO TEMPO\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2280,6 +2319,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -2333,7 +2373,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA PAREGGIO PRIMO TEMPO\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2349,6 +2390,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 10 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -2868,7 +2910,8 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA TIRI IN PORTA AL 70° 6+6\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 1 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2884,6 +2927,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 1 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -2919,7 +2963,8 @@ def main():
                     over_line = hg + ag + 2.5
                     msg = (
                         "⚽️ GIOCA ESPULSIONE OSPITE ENTRO IL 15°\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 1 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2933,6 +2978,7 @@ def main():
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live : {hg} - {ag}\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 1 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )

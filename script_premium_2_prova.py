@@ -341,7 +341,7 @@ def main():
                     and red_a == 0
                     and +0.5 <= handi_val <= +4.0
                     and ish == "1"
-                    and minute in [53]
+                    and minute in [52]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "1-1"
@@ -1868,7 +1868,7 @@ def main():
                     and red_a == 0
                     and -2.5 <= handi_val <= -0.0
                     and ish == "1"
-                    and minute in [53]
+                    and minute in [52]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "2-2",
@@ -2899,7 +2899,7 @@ def main():
                     and red_a == 1
                     and 1 <= minute <= 15
                     and (hg, ag) in [
-                        (0,0),(1,1),(1,0),(0,1)
+                        (0,0),(1,1),(1,0),(0,1),(2,0),(3,0),(2,1)
                     ]  
                     and datt_h >= 0
                     and on_h >= 0
@@ -2910,9 +2910,9 @@ def main():
                     and max(float(x.strip()) for x in p_goal[0].split(",")) >= 3.5
                     and isinstance(p_asian, list)
                     and len(p_asian) == 1
-                    and min(float(x.strip()) for x in p_asian[0].split(",")) <= -1.5
+                    and min(float(x.strip()) for x in p_asian[0].split(",")) <= -2.0
                 ):
-                    over_line = hg + ag + 1.5
+                    over_line = hg + ag + 2.5
                     msg = (
                         "⚽️ GIOCA ESPULSIONE OSPITE ENTRO IL 15°\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n\n"

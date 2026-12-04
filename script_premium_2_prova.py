@@ -521,7 +521,7 @@ def main():
                         "1-2",
                         "2-1"
                     )
-                    and datt_h >= 0                 # attacchi pericolosi casa
+                    and datt_h >= 99                 # attacchi pericolosi casa
                     and match_id in ht_shots_on
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1      # Tiri in porta casa 2°T
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 2    # Tiri in porta ospite 2°T
@@ -680,7 +680,7 @@ def main():
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 2    # Tiri in porta ospite 2°T
                     and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0     # Tiri fuori casa 2°T
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0   # Tiri fuori ospite 2°T
-                    and (on_h - ht_shots_on[match_id]["tiri_porta_casa"]) + (off_h - ht_shots_on[match_id]["tiri_fuori_casa"]) >= 4      # Tiri totali casa 2°T
+                    and (on_h - ht_shots_on[match_id]["tiri_porta_casa"]) + (off_h - ht_shots_on[match_id]["tiri_fuori_casa"]) >= 3      # Tiri totali casa 2°T
                     and (on_a - ht_shots_on[match_id]["tiri_porta_ospite"]) + (off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]) >= 3  # Tiri totali ospite 2°T
                     and ht_shots_on[match_id]["tiri_porta_casa"] >= 2             # Tiri in porta casa 1°T
                     and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2           # Tiri in porta ospite 1°T
@@ -2145,7 +2145,7 @@ def main():
                         "1-2",
                         "2-1"
                     )
-                    and datt_h >= 0                 # attacchi pericolosi casa
+                    and datt_h >= 99                 # attacchi pericolosi casa
                     and match_id in ht_shots_on
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2      # Tiri in porta casa 2°T
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 1    # Tiri in porta ospite 2°T
@@ -2227,7 +2227,7 @@ def main():
                     and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0     # Tiri fuori casa 2°T
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0   # Tiri fuori ospite 2°T
                     and (on_h - ht_shots_on[match_id]["tiri_porta_casa"]) + (off_h - ht_shots_on[match_id]["tiri_fuori_casa"]) >= 3      # Tiri totali casa 2°T
-                    and (on_a - ht_shots_on[match_id]["tiri_porta_ospite"]) + (off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]) >= 4  # Tiri totali ospite 2°T
+                    and (on_a - ht_shots_on[match_id]["tiri_porta_ospite"]) + (off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]) >= 3  # Tiri totali ospite 2°T
                     and ht_shots_on[match_id]["tiri_porta_casa"] >= 2             # Tiri in porta casa 1°T
                     and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2           # Tiri in porta ospite 1°T
                     and off_h >= 0                   # tiri fuori casa

@@ -2543,7 +2543,7 @@ def main():
                     and handi_val is not None
                     and red_h == 0
                     and red_a == 0
-                    and -4.0 <= handi_val <= +0.5
+                    and -4.0 <= handi_val <= +4.5
                 ):
                     over_line = hg + ag + 1.5
                     msg = (
@@ -2654,7 +2654,7 @@ def main():
                     and handi_val is not None
                     and red_h == 0
                     and red_a == 0
-                    and -4.0 <= handi_val <= +0.5
+                    and -4.0 <= handi_val <= +4.5
                 ):
                     over_line = hg + ag + 1.5
                     msg = (

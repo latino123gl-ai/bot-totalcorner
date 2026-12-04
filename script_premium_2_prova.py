@@ -2611,7 +2611,7 @@ def main():
                         or
                         (
                             "Louletano" in home                    # 10° SQUADRA
-                            and ish == "1"
+                            and ish == "0"
                             and 50 <= minute <= 60                 # Minuto
                             and (hg, ag) == (2,1)              # Risultato
                             and datt_h >= 99                    # Attacchi pericolosi

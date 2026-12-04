@@ -2220,7 +2220,7 @@ def main():
                         "1-2",
                         "2-1"
                     )
-                    and datt_h >= 99                                              # attacchi pericolosi casa
+                    and datt_h >= 0                                               # attacchi pericolosi casa
                     and match_id in ht_shots_on
                     and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2      # Tiri in porta casa 2°T
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 1    # Tiri in porta ospite 2°T

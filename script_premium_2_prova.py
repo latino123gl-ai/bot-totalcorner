@@ -2501,7 +2501,7 @@ def main():
                     over_line = hg + ag + 1.5
                     msg = (
                         "FAVORITA LIVE PERDE\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2514,7 +2514,8 @@ def main():
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        f"✅ OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 1 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )
@@ -2608,10 +2609,10 @@ def main():
                     and red_a == 0
                     and -4.0 <= handi_val <= +0.5
                 ):
-                    over_line = hg + ag + 0.5
+                    over_line = hg + ag + 1.5
                     msg = (
                         "FAVORITA LIVE PERDE\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n\n"
+                        f"✅ OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
                         f"Ora inizio: {start}\n\n"
@@ -2624,7 +2625,8 @@ def main():
                         f"Tiri fuori: {off_h} - {off_a}\n"
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato attuale: {hg} - {ag}\n\n"
-                        f"✅ GIOCARE OVER {over_line:.1f}\n"
+                        f"✅ OVER {over_line:.1f}\n"
+                        "🔴 GIOCARE 1 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"
                     )

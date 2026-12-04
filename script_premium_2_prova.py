@@ -2419,7 +2419,7 @@ def main():
                     send_msg(msg)                    
                     state["r29"] = True
 
-            # =============== ⚽️ DA GIOCARE METODO TIRI IN PORTA 1 ===============
+            # =============== ⚽️ FAVORITA LIVE PERDE ===============
                 # Solo MASCHILI, casa -1.0..-2.5, minuto 59,
                 # risultati ammessi, pericolosi >= 0,
                 # tiri in porta >= 0, tiri totali >= 0
@@ -2427,116 +2427,68 @@ def main():
                     not state["r30"]                      # non ancora mandato
                     and (
                         (
-                            "Tung" in home                  # 1° SQUADRA
-                            and ish == "1"
-                            and 50 <= minute <= 60         # Minuto
-                            and (hg, ag) == (0,0)          # Risultato
-                            and datt_h >= 99                # Attacchi pericolosi
-                            and (
-                                (on_h >= 6 and on_a >= 3)   # Tiri in porta
-                                or
-                                (on_h >= 5 and on_a >= 4)
-                            )
-                            and (
-                                (off_h >= 5 and off_a >= 7)  # Tiri fuori 
-                                or
-                                (off_h >= 4 and off_a >= 8)  # Tiri fuori 
-                            )
+                            "Toulouse" in home                  # 1° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44         # Minuto
+                            and (hg, ag) in [
+                                (1,0)
+                            ]                              # Risultato
+                            and datt_h >= 0                # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa
                         )
                         or
                         (
-                            "Wisla" in home                 # 2° SQUADRA
-                            and ish == "1"
-                            and 50 <= minute <= 60              # Minuto
-                            and (hg, ag) == (0,0)           # Risultato
-                            and datt_h >= 99                 # Attacchi pericolosi
-                            and (
-                                (on_h >= 7 and on_a >= 3)    # Tiri in porta
-                                or
-                                (on_h >= 6 and on_a >= 4)
-                            )
-                            and (
-                                (off_h >= 5 and off_a >= 3)  # Tiri fuori 
-                                or
-                                (off_h >= 4 and off_a >= 4)  # Tiri fuori 
-                            )
+                            "Bologna" in home                 # 2° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44         # Minuto
+                            and (hg, ag) in [
+                                (1,0)
+                            ]                # Risultato
+                            and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa
                         )
                         or
                         (
-                            "Fanatico" in home                  # 3° SQUADRA
-                            and ish == "1"
-                            and 50 <= minute <= 60                # Minuto
-                            and (hg, ag) == (1,0)             # Risultato
-                            and datt_h >= 99                   # Attacchi pericolosi
-                            and (
-                                (on_h >= 3 and on_a >= 2)      # Tiri in porta
-                                or
-                                (on_h >= 5 and on_a >= 4)
-                            ) 
-                            and (
-                                (off_h >= 4 and off_a >= 0)  # Tiri fuori 
-                                or
-                                (off_h >= 22 and off_a >= 22)  # Tiri fuori 
-                            )
+                            "Athletic Bilbao" in home                 # 3° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44         # Minuto
+                            and (hg, ag) in [
+                                (1,0)
+                            ]                # Risultato
+                            and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa
                         )
                         or
                         (
-                            "Montpellier" in home                    # 4° SQUADRA
-                            and ish == "1"
-                            and 50 <= minute <= 60                 # Minuto
-                            and (hg, ag) == (2,1)              # Risultato
-                            and datt_h >= 99                    # Attacchi pericolosi
-                            and (
-                                (on_h >= 5 and on_a >= 3)       # Tiri in porta
-                                or
-                                (on_h >= 4 and on_a >= 4)
-                            ) 
-                            and (
-                                (off_h >= 3 and off_a >= 3)  # Tiri fuori 
-                                or
-                                (off_h >= 22 and off_a >= 22)  # Tiri fuori 
-                            )
+                            "Barcelona" in home                 # 4° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44         # Minuto
+                            and (hg, ag) in [
+                                (0,1)
+                            ]                # Risultato
+                            and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa
                         )
                         or
                         (
-                            "Redcar" in home                  # 5° SQUADRA
-                            and ish == "1"
-                            and 50 <= minute <= 60                  # Minuto
-                            and (hg, ag) == (1,0)               # Risultato
-                            and datt_h >= 99                     # Attacchi pericolosi
-                            and (                     
-                                (on_h >= 5 and on_a >= 6)        # Tiri in porta
-                                or
-                                (on_h >= 4 and on_a >= 7)
-                            ) 
-                            and (
-                                (off_h >= 5 and off_a >= 6)  # Tiri fuori 
-                                or
-                                (off_h >= 22 and off_a >= 22)  # Tiri fuori 
-                            )
+                            "Hannover 96" in home                 # 5° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44         # Minuto
+                            and (hg, ag) in [
+                                (1,0)
+                            ]                # Risultato
+                            and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa
                         )
                         or
                         (
-                            "Colchester" in home                  # 6° SQUADRA
-                            and ish == "1"
-                            and 50 <= minute <= 60                  # Minuto
-                            and (hg, ag) == (2,1)               # Risultato
-                            and datt_h >= 99                     # Attacchi pericolosi
-                            and (                     
-                                (on_h >= 5 and on_a >= 5)        # Tiri in porta
-                                or
-                                (on_h >= 4 and on_a >= 6)
-                            )  
-                            and (
-                                (off_h >= 3 and off_a >= 6)  # Tiri fuori 
-                                or
-                                (off_h >= 22 and off_a >= 22)  # Tiri fuori 
-                            )
+                            "Wurzburger Kickers" in home                 # 6° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44             # Minuto
+                            and (hg, ag) in [
+                                (1,0)
+                            ]                               # Risultato
+                            and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa
                         )
                     )                    
@@ -2546,9 +2498,9 @@ def main():
                     and red_a == 0
                     and -4.0 <= handi_val <= +0.5
                 ):
-                    over_line = hg + ag + 0.5
+                    over_line = hg + ag + 1.5
                     msg = (
-                        "DA GIOCARE METODO TIRI IN PORTA\n\n"
+                        "FAVORITA LIVE PERDE\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
@@ -2569,7 +2521,7 @@ def main():
                     send_msg(msg)
                     state["r30"] = True
 
-            # =============== ⚽️ DA GIOCARE METODO TIRI IN PORTA 2 ===============
+            # =============== ⚽️ FAVORITA LIVE PERDE 2 ===============
                 # Solo MASCHILI, casa -1.0..-2.5, minuto 59,
                 # risultati ammessi, pericolosi >= 0,
                 # tiri in porta >= 0, tiri totali >= 0
@@ -2577,59 +2529,35 @@ def main():
                     not state["r31"]                      # non ancora mandato
                     and (
                         (
-                            "Nice" in home                  # 7° SQUADRA
-                            and ish == "1"
-                            and 50 <= minute <= 60             # Minuto
-                            and (hg, ag) == (2,1)          # Risultato
-                            and datt_h >= 99                # Attacchi pericolosi
-                            and (
-                                (on_h >= 6 and on_a >= 3)   # Tiri in porta
-                                or
-                                (on_h >= 5 and on_a >= 4)
-                            )
-                            and (
-                                (off_h >= 9 and off_a >= 6)  # Tiri fuori 
-                                or
-                                (off_h >= 8 and off_a >= 7)  # Tiri fuori 
-                            )
+                            "Rapid Vienna" in home                 # 7° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44         # Minuto
+                            and (hg, ag) in [
+                                (0,1)
+                            ]                # Risultato
+                            and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa
                         )
                         or
                         (
-                            "Charleroi" in home                 # 8° SQUADRA
-                            and ish == "1"
-                            and 50 <= minute <= 60              # Minuto
-                            and (hg, ag) == (0,0)           # Risultato
-                            and datt_h >= 99                 # Attacchi pericolosi
-                            and (
-                                (on_h >= 6 and on_a >= 3)    # Tiri in porta
-                                or
-                                (on_h >= 5 and on_a >= 4)
-                            )
-                            and (
-                                (off_h >= 7 and off_a >= 3)  # Tiri fuori 
-                                or
-                                (off_h >= 6 and off_a >= 4)  # Tiri fuori 
-                            )
+                            "FC Blau Weiss Linz" in home                 # 8° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44         # Minuto
+                            and (hg, ag) in [
+                                (0,1)
+                            ]                # Risultato
+                            and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa
                         )
                         or
                         (
-                            "Leamington" in home                  # 9° SQUADRA
-                            and ish == "1"
-                            and 50 <= minute <= 60                # Minuto
-                            and (hg, ag) == (1,2)             # Risultato
-                            and datt_h >= 99                   # Attacchi pericolosi
-                            and (
-                                (on_h >= 5 and on_a >= 7)      # Tiri in porta
-                                or
-                                (on_h >= 4 and on_a >= 8)
-                            ) 
-                            and (
-                                (off_h >= 3 and off_a >= 5)  # Tiri fuori 
-                                or
-                                (off_h >= 22 and off_a >= 22)  # Tiri fuori 
-                            )
+                            "Slovan Liberec" in home                 # 9° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44         # Minuto
+                            and (hg, ag) in [
+                                (0,1)
+                            ]                # Risultato
+                            and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa
                         )
                         or
@@ -2653,40 +2581,24 @@ def main():
                         )
                         or
                         (
-                            "Swindon" in home                  # 11° SQUADRA
-                            and ish == "1"
-                            and 50 <= minute <= 60                  # Minuto
-                            and (hg, ag) == (0,1)               # Risultato
-                            and datt_h >= 99                     # Attacchi pericolosi
-                            and (                     
-                                (on_h >= 4 and on_a >= 4)        # Tiri in porta
-                                or
-                                (on_h >= 3 and on_a >= 5)
-                            ) 
-                            and (
-                                (off_h >= 8 and off_a >= 4)  # Tiri fuori 
-                                or
-                                (off_h >= 22 and off_a >= 22)  # Tiri fuori 
-                            )
+                            "Wurzburger Kickers" in home                 # 11° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44         # Minuto
+                            and (hg, ag) in [
+                                (1,0)
+                            ]                # Risultato
+                            and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa
                         )
                         or
                         (
-                            "Taipei" in home                  # 12° SQUADRA
-                            and ish == "1"
-                            and 50 <= minute <= 60                  # Minuto
-                            and (hg, ag) == (1,1)               # Risultato
-                            and datt_h >= 99                     # Attacchi pericolosi
-                            and (                     
-                                (on_h >= 4 and on_a >= 6)        # Tiri in porta
-                                or
-                                (on_h >= 3 and on_a >= 7)
-                            )  
-                            and (
-                                (off_h >= 5 and off_a >= 3)  # Tiri fuori 
-                                or
-                                (off_h >= 22 and off_a >= 22)  # Tiri fuori 
-                            )
+                            "Wurzburger Kickers" in home                 # 12° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44         # Minuto
+                            and (hg, ag) in [
+                                (1,0)
+                            ]                # Risultato
+                            and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa
                         )
                     )                    
@@ -2698,7 +2610,7 @@ def main():
                 ):
                     over_line = hg + ag + 0.5
                     msg = (
-                        "DA GIOCARE METODO TIRI IN PORTA\n\n"
+                        "FAVORITA LIVE PERDE\n\n"
                         f"✅ GIOCARE OVER {over_line:.1f}\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"

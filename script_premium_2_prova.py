@@ -2485,11 +2485,11 @@ def main():
                         )
                         or
                         (
-                            "Bologna" in home                 # 2° SQUADRA
+                            "Heracles" in home                 # 2° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [
-                                (1,0)
+                                (0,1)
                             ]                # Risultato
                             and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa
@@ -2599,7 +2599,29 @@ def main():
                         )
                         or
                         (
-                            "Slovan Liberec" in home                 # 9° SQUADRA
+                            "Nacional" in home                 # 9° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44         # Minuto
+                            and (hg, ag) in [
+                                (1,0)
+                            ]                # Risultato
+                            and datt_h >= 0                 # Attacchi pericolosi
+                            and tot_shots_h >= 0             # Tiri totali casa
+                        )
+                        or
+                        (
+                            "Santa Clara" in home                 # 10° SQUADRA
+                            and ish == "0"
+                            and 1 <= minute <= 44         # Minuto
+                            and (hg, ag) in [
+                                (1,0)
+                            ]                # Risultato
+                            and datt_h >= 0                 # Attacchi pericolosi
+                            and tot_shots_h >= 0             # Tiri totali casa
+                        )
+                        or
+                        (
+                            "Crvena Zvezda" in home                 # 11° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [
@@ -2610,41 +2632,11 @@ def main():
                         )
                         or
                         (
-                            "Louletano" in home                    # 10° SQUADRA
-                            and ish == "0"
-                            and 50 <= minute <= 60                 # Minuto
-                            and (hg, ag) == (2,1)              # Risultato
-                            and datt_h >= 99                    # Attacchi pericolosi
-                            and (
-                                (on_h >= 6 and on_a >= 3)       # Tiri in porta
-                                or
-                                (on_h >= 5 and on_a >= 4)
-                            ) 
-                            and (
-                                (off_h >= 3 and off_a >= 5)  # Tiri fuori 
-                                or
-                                (off_h >= 22 and off_a >= 22)  # Tiri fuori 
-                            )
-                            and tot_shots_h >= 0             # Tiri totali casa
-                        )
-                        or
-                        (
-                            "Wurzburger Kickers" in home                 # 11° SQUADRA
+                            "Trabzonspor" in home                 # 12° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [
-                                (1,0)
-                            ]                # Risultato
-                            and datt_h >= 0                 # Attacchi pericolosi
-                            and tot_shots_h >= 0             # Tiri totali casa
-                        )
-                        or
-                        (
-                            "Wurzburger Kickers" in home                 # 12° SQUADRA
-                            and ish == "0"
-                            and 1 <= minute <= 44         # Minuto
-                            and (hg, ag) in [
-                                (1,0)
+                                (0,1)
                             ]                # Risultato
                             and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa

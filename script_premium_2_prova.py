@@ -666,7 +666,7 @@ def main():
                     and red_a == 0
                     and -1.0 <= handi_val <= +1.0
                     and ish == "1"
-                    and minute in [55, 57, 65]
+                    and minute in [55, 57, 68]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-1",
                         "1-0",
@@ -676,7 +676,7 @@ def main():
                     )
                     and datt_h >= 0                                              # attacchi pericolosi casa
                     and match_id in ht_shots_on
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 0      # Tiri in porta casa 2°T
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1      # Tiri in porta casa 2°T
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 2    # Tiri in porta ospite 2°T
                     and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0     # Tiri fuori casa 2°T
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0   # Tiri fuori ospite 2°T

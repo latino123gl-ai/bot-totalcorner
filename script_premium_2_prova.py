@@ -2636,7 +2636,7 @@ def main():
                         (
                             home.strip().casefold() == "fortuna fittard"                 # 12° SQUADRA
                             and ish == "1"
-                            and 1 <= minute <= 66         # Minuto
+                            and 50 <= minute <= 66         # Minuto
                             and (hg, ag) in [
                                 (0,0)
                             ]                # Risultato

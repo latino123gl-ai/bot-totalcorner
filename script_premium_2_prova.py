@@ -2634,7 +2634,7 @@ def main():
                         )
                         or
                         (
-                            home.lower() == "Fortuna Sittard"                 # 12° SQUADRA
+                            home.lower() == "fortuna sittard"                 # 12° SQUADRA
                             and ish == "1"
                             and 50 <= minute <= 76         # Minuto
                             and (hg, ag) in [

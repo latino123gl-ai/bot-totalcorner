@@ -2476,7 +2476,7 @@ def main():
                     not state["r30"]                      # non ancora mandato
                     and (
                         (
-                            home.strip().casefold() == "Toulouse"                  # 1° SQUADRA
+                            home.casefold() == "Toulouse".casefold()       # 1° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [
@@ -2487,7 +2487,7 @@ def main():
                         )
                         or
                         (
-                            home.strip().casefold() == "Heracles"                 # 2° SQUADRA
+                            home.casefold() == "Heracles".casefold()       # 2° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [
@@ -2498,7 +2498,7 @@ def main():
                         )
                         or
                         (
-                            home.strip().casefold() == "Athletic Bilbao"                 # 3° SQUADRA
+                            home.casefold() == "Athletic Bilbao".casefold()       # 3° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [
@@ -2509,7 +2509,7 @@ def main():
                         )
                         or
                         (
-                            home.strip().casefold() == "Barcelona"                 # 4° SQUADRA
+                            home.casefold() == "Barcelona".casefold()       # 4° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [
@@ -2520,7 +2520,7 @@ def main():
                         )
                         or
                         (
-                            home.strip().casefold() == "Hannover 96"                 # 5° SQUADRA
+                            home.casefold() == "Wurzburger Kickers".casefold()       # 5° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [
@@ -2531,7 +2531,7 @@ def main():
                         )
                         or
                         (
-                            home.strip().casefold() == "Wurzburger Kickers"                 # 6° SQUADRA
+                            home.casefold() == "Wurzburger Kickers".casefold()       # 6° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44             # Minuto
                             and (hg, ag) in [
@@ -2579,7 +2579,7 @@ def main():
                     not state["r31"]                      # non ancora mandato
                     and (
                         (
-                            home.strip().casefold() == "Rapid Vienna"                 # 7° SQUADRA
+                            home.casefold() == "Rapid Vienna".casefold()       # 7° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [
@@ -2590,7 +2590,7 @@ def main():
                         )
                         or
                         (
-                            home.strip().casefold() == "FC Blau Weiss Linz"               # 8° SQUADRA
+                            home.casefold() == "FC Blau Weiss Linz".casefold()       # 8° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [
@@ -2601,7 +2601,7 @@ def main():
                         )
                         or
                         (
-                            home.strip().casefold() == "Nacional"                 # 9° SQUADRA
+                            home.casefold() == "Nacional".casefold()       # 9° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [
@@ -2612,7 +2612,7 @@ def main():
                         )
                         or
                         (
-                            home.strip().casefold() == "Santa Clara"                 # 10° SQUADRA
+                            home.casefold() == "Santa Clara".casefold()         # 10° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [
@@ -2623,7 +2623,7 @@ def main():
                         )
                         or
                         (
-                            home.strip().casefold() == "Crvena Zvezda"                 # 11° SQUADRA
+                            home.casefold() == "Crvena Zvezda".casefold()         # 11° SQUADRA
                             and ish == "0"
                             and 1 <= minute <= 44         # Minuto
                             and (hg, ag) in [

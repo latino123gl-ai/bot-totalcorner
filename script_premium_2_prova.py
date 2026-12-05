@@ -434,7 +434,7 @@ def main():
                     and red_a == 0
                     and +0.0 <= handi_val <= +4.0
                     and ish == "1"
-                    and 55 <= minute <= 60
+                    and minute in [55, 57, 60]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "1-1"
@@ -513,7 +513,7 @@ def main():
                     and red_a == 0
                     and -1.0 <= handi_val <= +1.0
                     and ish == "1"
-                    and 55 <= minute <= 60
+                    and minute in [55, 57, 60]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-1",
                         "1-0",
@@ -589,7 +589,7 @@ def main():
                     and red_a == 0
                     and -1.0 <= handi_val <= +1.0
                     and ish == "1"
-                    and 56 <= minute <= 62
+                    and minute in [55, 58, 62]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "0-1",
@@ -666,7 +666,7 @@ def main():
                     and red_a == 0
                     and -1.0 <= handi_val <= +1.0
                     and ish == "1"
-                    and 55 <= minute <= 85
+                    and minute in [55, 57, 65]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-1",
                         "1-0",
@@ -676,14 +676,14 @@ def main():
                     )
                     and datt_h >= 0                                              # attacchi pericolosi casa
                     and match_id in ht_shots_on
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 1      # Tiri in porta casa 2°T
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 0      # Tiri in porta casa 2°T
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 2    # Tiri in porta ospite 2°T
                     and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0     # Tiri fuori casa 2°T
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0   # Tiri fuori ospite 2°T
-                    and (on_h - ht_shots_on[match_id]["tiri_porta_casa"]) + (off_h - ht_shots_on[match_id]["tiri_fuori_casa"]) >= 3      # Tiri totali casa 2°T
+                    and (on_h - ht_shots_on[match_id]["tiri_porta_casa"]) + (off_h - ht_shots_on[match_id]["tiri_fuori_casa"]) >= 1      # Tiri totali casa 2°T
                     and (on_a - ht_shots_on[match_id]["tiri_porta_ospite"]) + (off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]) >= 3  # Tiri totali ospite 2°T
                     and ht_shots_on[match_id]["tiri_porta_casa"] >= 2             # Tiri in porta casa 1°T
-                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2           # Tiri in porta ospite 1°T
+                    and ht_shots_on[match_id]["tiri_porta_ospite"] >= 1           # Tiri in porta ospite 1°T
                     and off_h >= 0                   # tiri fuori casa live
                     and tot_shots_h >= 0             # tiri totali casa live
                     and isinstance(p_goal, list)
@@ -755,7 +755,7 @@ def main():
                     and red_a == 0
                     and -2.5 <= handi_val <= -0.0
                     and ish == "1"
-                    and 55 <= minute <= 62
+                    and minute in [55, 58, 62]
                     and f"{hf_hg}-{hf_ag}" in (
                         "1-1",
                         "0-0"
@@ -952,7 +952,7 @@ def main():
                     and red_a == 0
                     and -2.5 <= handi_val <= -0.0
                     and ish == "1"
-                    and 55 <= minute <= 60
+                    and minute in [55, 57, 60]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "9-9"
@@ -1098,7 +1098,7 @@ def main():
                     and red_a == 0
                     and -2.5 <= handi_val <= -0.0
                     and ish == "1"
-                    and 55 <= minute <= 60
+                    and minute in [55, 57, 60]
                     and f"{hf_hg}-{hf_ag}" in (
                         "1-1",
                         "2-2"
@@ -1250,7 +1250,7 @@ def main():
                     and red_a == 0
                     and -2.5 <= handi_val <= -0.0
                     and ish == "1"
-                    and 55 <= minute <= 60
+                    and minute in [55, 57, 60]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-1",
                         "1-2"
@@ -1395,7 +1395,7 @@ def main():
                     and red_a == 0
                     and -2.5 <= handi_val <= -0.0
                     and ish == "1"
-                    and 55 <= minute <= 60
+                    and minute in [55, 57, 60]
                     and f"{hf_hg}-{hf_ag}" in (
                         "1-0",
                         "2-0",
@@ -1554,7 +1554,7 @@ def main():
                     and red_a == 0
                     and -2.5 <= handi_val <= -0.0
                     and ish == "1"
-                    and 60 <= minute <= 70
+                    and minute in [60, 65, 70]
                     and f"{hf_hg}-{hf_ag}" in (
                         "1-0",
                         "2-0",
@@ -1659,7 +1659,7 @@ def main():
                     and red_a == 0
                     and -2.5 <= handi_val <= -0.0
                     and ish == "1"
-                    and 55 <= minute <= 60
+                    and minute in [55, 57, 60]
                     and f"{hf_hg}-{hf_ag}" in (
                         "1-1",
                         "0-1",
@@ -2137,7 +2137,7 @@ def main():
                     and red_a == 0
                     and -1.0 <= handi_val <= +1.0
                     and ish == "1"
-                    and 55 <= minute <= 60
+                    and minute in [55, 57, 60]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-1",
                         "1-0",
@@ -2212,7 +2212,7 @@ def main():
                     and red_a == 0
                     and -1.0 <= handi_val <= +1.0
                     and ish == "1"
-                    and 55 <= minute <= 60
+                    and minute in [55, 57, 60]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-1",
                         "1-0",
@@ -2338,7 +2338,7 @@ def main():
                     and red_a == 0
                     and -1.0 <= handi_val <= +1.0
                     and ish == "1"
-                    and 55 <= minute <= 60
+                    and minute in [55, 57, 60]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "9-9"
@@ -2410,7 +2410,7 @@ def main():
                     and red_a == 0
                     and -1.0 <= handi_val <= +1.0
                     and ish == "1"
-                    and 55 <= minute <= 60
+                    and minute in [55, 57, 60]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-0",
                         "9-9"
@@ -2851,7 +2851,7 @@ def main():
                     and red_a == 0
                     and -1.0 <= handi_val <= +1.0
                     and ish == "1"
-                    and 65 <= minute <= 70
+                    and minute in [65, 67, 70]
                     and f"{hf_hg}-{hf_ag}" in (
                         "0-1",
                         "1-0",

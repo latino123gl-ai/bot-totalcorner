@@ -1570,17 +1570,19 @@ def main():
                         "2-2"
                     )
                     and match_id in ht_shots_on
-                    and attacchi_pericolosi_casa_2t >= 1                              # Attacchi pericolosi casa 2°T
-                    and attacchi_pericolosi_ospite_2t >= 1                            # Attacchi pericolosi ospite 2°T
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2          # Tiri in porta casa 2°T
-                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0        # Tiri in porta ospite 2°T
-                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 2         # Tiri in porta casa 2°T
-                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0       # Tiri fuori ospite 2°T
-                    and ht_shots_on[match_id]["attacchi_pericolosi_casa"] >= 25       # Attacchi pericolosi casa 1°T
+                    and attacchi_pericolosi_casa_2t >= 17                             # Attacchi pericolosi casa 2°T
+                    and attacchi_pericolosi_ospite_2t >= 0                            # Attacchi pericolosi ospite 2°T             
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 3          # Tiri in porta casa 2° tempo
+                    and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0        # Tiri in porta ospite 2° tempo
+                    and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0         # Tiri fuori casa 2° tempo
+                    and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0       # Tiri fuori ospite 2° tempo
+                    and (on_h - ht_shots_on[match_id]["tiri_porta_casa"]) + (off_h - ht_shots_on[match_id]["tiri_fuori_casa"]) >= 6      # Tiri totali casa 2°T
+                    and (on_a - ht_shots_on[match_id]["tiri_porta_ospite"]) + (off_a - ht_shots_on[match_id]["tiri_fuori_ospite"]) >= 0  # Tiri totali ospite 2°T
+                    and ht_shots_on[match_id]["attacchi_pericolosi_casa"] >= 30       # Attacchi pericolosi casa 1°T
                     and ht_shots_on[match_id]["attacchi_pericolosi_ospite"] >= 0      # Attacchi pericolosi ospite 1°T
                     and ht_shots_on[match_id]["tiri_porta_casa"] >= 3                 # Tiri in porta casa 1° tempo
                     and ht_shots_on[match_id]["tiri_porta_ospite"] >= 2               # Tiri in porta ospite 1° tempo
-                    and datt_h >= 40                 # Attacchi pericolosi live
+                    and datt_h >= 50                 # Attacchi pericolosi live
                     and (on_h + on_a) >= 13          # tiri in porta casa e ospite live
                     and on_h >= 8                    # tiri in porta casa live
                     and on_a >= 4                    # tiri in porta ospite live

@@ -2634,7 +2634,7 @@ def main():
                         )
                         or
                         (
-                            home.strip().casefold() == "Fortuna Sittard"                 # 12° SQUADRA
+                            home.strip().casefold() == "fortuna fittard"                 # 12° SQUADRA
                             and ish == "1"
                             and 1 <= minute <= 66         # Minuto
                             and (hg, ag) in [

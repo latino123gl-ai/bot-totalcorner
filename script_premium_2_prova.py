@@ -2634,11 +2634,11 @@ def main():
                         )
                         or
                         (
-                            home.strip().casefold() == "Trabzonspor"                 # 12° SQUADRA
-                            and ish == "0"
-                            and 1 <= minute <= 44         # Minuto
+                            home.strip().casefold() == "Fortuna Sittard"                 # 12° SQUADRA
+                            and ish == "1"
+                            and 1 <= minute <= 66         # Minuto
                             and (hg, ag) in [
-                                (0,1)
+                                (0,0)
                             ]                # Risultato
                             and datt_h >= 0                 # Attacchi pericolosi
                             and tot_shots_h >= 0             # Tiri totali casa

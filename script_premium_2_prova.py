@@ -960,7 +960,7 @@ def main():
                     and match_id in ht_shots_on
                     and attacchi_pericolosi_casa_2t >= 14                           # Attacchi pericolosi casa 2°T
                     and attacchi_pericolosi_ospite_2t >= 0                          # Attacchi pericolosi ospite 2°T
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2        # Tiri in porta casa 2°T
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 3        # Tiri in porta casa 2°T
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0      # Tiri in porta ospite 2°T
                     and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0       # Tiri fuori casa 2°T
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0     # Tiri fuori ospite 2°T
@@ -988,7 +988,7 @@ def main():
                     over_line = hg + ag + 0.5
                     msg = (
                         "⚽ GIOCA FAVORITA PAREGGIA\n\n"
-                        f"✅ OVER {over_line:.1f} al Minuto 85\n"
+                        f"✅ OVER {over_line:.1f}\n"
                         "🔴 GIOCARE 25 💶\n\n"
                         f"Lega: {league}\n"
                         f"Partita: {home} vs {away}\n"
@@ -1008,7 +1008,7 @@ def main():
                         f"Tiri fuori live: {off_h} - {off_a}\n"
                         f"Risultato 1°T: {hf_hg}-{hf_ag}\n"
                         f"Risultato live: {hg} - {ag}\n\n"
-                        f"✅ OVER {over_line:.1f} al Minuto 85\n"
+                        f"✅ OVER {over_line:.1f}\n"
                         "🔴 GIOCARE 25 💶\n"
                         "------------------------\n"
                         "🔵 QUOTA MINIMA → 1.40\n"

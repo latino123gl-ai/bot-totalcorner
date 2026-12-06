@@ -960,7 +960,7 @@ def main():
                     and match_id in ht_shots_on
                     and attacchi_pericolosi_casa_2t >= 14                           # Attacchi pericolosi casa 2°T
                     and attacchi_pericolosi_ospite_2t >= 0                          # Attacchi pericolosi ospite 2°T
-                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 3        # Tiri in porta casa 2°T
+                    and on_h >= ht_shots_on[match_id]["tiri_porta_casa"] + 2        # Tiri in porta casa 2°T
                     and on_a >= ht_shots_on[match_id]["tiri_porta_ospite"] + 0      # Tiri in porta ospite 2°T
                     and off_h >= ht_shots_on[match_id]["tiri_fuori_casa"] + 0       # Tiri fuori casa 2°T
                     and off_a >= ht_shots_on[match_id]["tiri_fuori_ospite"] + 0     # Tiri fuori ospite 2°T
